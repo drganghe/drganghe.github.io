@@ -56,10 +56,10 @@ Cayuse and OneRF require authorized sign-in.
 
 ## Grant lifecycle {#grant-lifecycle}
 
-- [01 · Find funding](#find-funding). Check sponsor fit, eligibility, and required approvals before committing to an application.
-- [02 · Develop & submit](#develop-submit). Prepare the budget and approvals, then route the complete package through SPAR.
-- [03 · Set up & manage](#set-up-manage). Activate the award, confirm OneRF access, and keep spending and reporting on track.
-- [04 · Close out](#close-out). Reconcile final expenses, complete sponsor reports, and archive the award record.
+- [1 · Find funding](#find-funding). Check sponsor fit, eligibility, and required approvals before committing to an application.
+- [2 · Develop & submit](#develop-submit). Prepare the budget and approvals, then route the complete package through SPAR.
+- [3 · Set up & manage](#set-up-manage). Activate the award, confirm OneRF access, and keep spending and reporting on track.
+- [4 · Close out](#close-out). Reconcile final expenses, complete sponsor reports, and archive the award record.
 
 ### A deadline to build around
 
@@ -75,7 +75,7 @@ Find steps for grant access, reporting, procurement, reimbursements, hiring, tim
 
 :::: {.preview-section}
 
-## 01 · Find funding {#find-funding}
+## 1 · Find funding {#find-funding}
 
 Confirm sponsor fit and feasibility before developing the application.
 
@@ -102,7 +102,7 @@ Bring the announcement, abstract, target deadline, collaborator list, and initia
 
 :::: {.preview-section}
 
-## 02 · Develop & submit {#develop-submit}
+## 2 · Develop & submit {#develop-submit}
 
 Build the application and route it through Baruch SPAR.
 
@@ -137,7 +137,7 @@ Fill out the project information on [Cayuse](https://cuny.app.cayuse.com/){targe
 
 :::: {.preview-section}
 
-## 03 · Set up & manage {#set-up-manage}
+## 3 · Set up & manage {#set-up-manage}
 
 Move from award notice to active project operations.
 
@@ -169,7 +169,7 @@ Consult SPAR and your RFCUNY project administrator for rebudgeting, changes in s
 
 :::: {.preview-section}
 
-## 04 · Close out {#close-out}
+## 4 · Close out {#close-out}
 
 Finish the work, reconcile the award, and preserve the submission record.
 

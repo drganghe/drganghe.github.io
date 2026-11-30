@@ -22,10 +22,10 @@ Cayuse and OneRF require authorized sign-in.
 
 ## Grant lifecycle
 
-- [01 · Find funding](#find-funding). Check sponsor fit, eligibility, and required approvals before committing to an application.
-- [02 · Develop & submit](#develop-submit). Prepare the budget and approvals, then route the complete package through SPAR.
-- [03 · Set up & manage](#set-up-manage). Activate the award, confirm OneRF access, and keep spending and reporting on track.
-- [04 · Close out](#close-out). Reconcile final expenses, complete sponsor reports, and archive the award record.
+- [1 · Find funding](#find-funding). Check sponsor fit, eligibility, and required approvals before committing to an application.
+- [2 · Develop & submit](#develop-submit). Prepare the budget and approvals, then route the complete package through SPAR.
+- [3 · Set up & manage](#set-up-manage). Activate the award, confirm OneRF access, and keep spending and reporting on track.
+- [4 · Close out](#close-out). Reconcile final expenses, complete sponsor reports, and archive the award record.
 
 ### A deadline to build around
 
@@ -39,7 +39,7 @@ See how the principal investigator, SPAR, and RFCUNY coordinate at each phase. [
 
 Find steps for grant access, reporting, procurement, reimbursements, hiring, time and leave, and faculty effort. [Open the OneRF workflows](#onerf-workflows).
 
-## 01 · Find funding
+## 1 · Find funding
 
 Confirm sponsor fit and feasibility before developing the application.
 
@@ -60,7 +60,7 @@ Bring the announcement, abstract, target deadline, collaborator list, and initia
 
 [Baruch research development and compliance resources](https://provost.baruch.cuny.edu/research-development-and-support/) · [Develop & submit](#develop-submit)
 
-## 02 · Develop & submit
+## 2 · Develop & submit
 
 Build the application and route it through Baruch SPAR.
 
@@ -89,7 +89,7 @@ Fill out the project information on [Cayuse](https://cuny.app.cayuse.com/), incl
 
 [Proposal Preparation and Submission](https://spar.baruch.cuny.edu/propprep/) · [SPAR Forms](https://spar.baruch.cuny.edu/frequently-used-docus-and-forms/) · [Set up & manage](#set-up-manage)
 
-## 03 · Set up & manage
+## 3 · Set up & manage
 
 Move from award notice to active project operations.
 
@@ -115,7 +115,7 @@ Consult SPAR and your RFCUNY project administrator for rebudgeting, changes in s
 
 [RFCUNY System Access and Grant Role Assignments](https://www.rfcuny.org/rfwebsite/principal-investigators/system-access-and-grant-role-assignments/) · [Subaward Guidance](https://www.rfcuny.org/RfWebsite/principal-investigators/manage-an-award/understanding-amending-a-subaward/) · [OneRF workflows](#onerf-workflows) · [Close out](#close-out)
 
-## 04 · Close out
+## 4 · Close out
 
 Finish the work, reconcile the award, and preserve the submission record.
 
