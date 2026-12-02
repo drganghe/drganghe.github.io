@@ -30,10 +30,10 @@ October 26, 2022
 
 > **NOTE:**
 >
-> Quantifying the cost savings of global solar photovoltaic supply chains  
-> John Paul Helveston, **Gang He**\*, and Michael R. Davidson  
-> *Nature* (2022)  
-> DOI: [10.1038/s41586-022-05316-6](https://doi.org/10.1038/s41586-022-05316-6)  
+> Quantifying the cost savings of global solar photovoltaic supply chains\
+> John Paul Helveston, **Gang He**\*, and Michael R. Davidson\
+> *Nature* (2022)\
+> DOI: [10.1038/s41586-022-05316-6](https://doi.org/10.1038/s41586-022-05316-6)\
 
 ## Abstract
 
@@ -77,27 +77,33 @@ Coverage: [E&E News](https://www.eenews.net/articles/how-bidens-made-in-america-
 
 Notable policy citations:
 
-- DIW Berlin. 2025. [Non-Price Criteria in Renewable Energy Auctions and Consequences for the European Solar PV Industry](https://www.diw.de/de/diw_01.c.997094.de/publikationen/diskussionspapiere/2026_2153/non-price_criteria_in_renewable_energy_auctions_and_consequences_for_the_european_solar_pv_industry.html).
+- UNCTAD. 2026. [Global Trade Update 2026: Accelerating climate action requires trade cooperation](https://unctad.org/system/files/official-document/ditcinf2026d10_en.pdf). p. 12.
 
-- Harvard Belfer Center. 2025. [Sustaining the Global Energy Transition](https://www.belfercenter.org/research-analysis/sustaining-global-energy-transition).
+- World Trade Organization. 2026. [World Trade Report 2026: A critical juncture for the world trading system](https://www.wto.org/english/res_e/publications_e/world-trade-report-2026_e.htm). p.98.
 
-- UNFCCC. 2025. [The Global Stocktake (GST) NDC Dialogue 2025 - Roundtable 2](https://unfccc.int/event/annual-gst-ndc-dialogue-mandated-event-0).
+- Bruegel. 2026. [Competitiveness and opportunities for European clean tech](https://www.bruegel.org/working-paper/competitiveness-and-opportunities-european-clean-tech). p.16.
 
-- Centre for Economic Policy Research. 2025. [The Economic Consequences of The Second Trump Administration: A Preliminary Assessment](https://cepr.org/publications/books-and-reports/economic-consequences-second-trump-administration-preliminary).
+- DIW Berlin. 2025. [Non-Price Criteria in Renewable Energy Auctions and Consequences for the European Solar PV Industry](https://www.diw.de/de/diw_01.c.997094.de/publikationen/diskussionspapiere/2026_2153/non-price_criteria_in_renewable_energy_auctions_and_consequences_for_the_european_solar_pv_industry.html). p.37.
 
-- MIT Center for Energy and Environmental Policy Research. 2025. [Good Spillover, Bad Spillover: Industrial Policy, Trade, and the Political Economy of Decarbonization](https://ceepr.mit.edu/good-spillover-bad-spillover-industrial-policy-trade-and-the-political-economy-of-decarbonization/).
+- Harvard Belfer Center. 2025. [Sustaining the Global Energy Transition](https://www.belfercenter.org/research-analysis/sustaining-global-energy-transition). p. 29.
 
-- UN, OECD, The World Bank, WTO and IMF. 2024. [Working Together for Better Climate Action: Carbon pricing, policy spillovers, and global climate goals](https://unctad.org/publication/working-together-better-climate-action).
+- UNFCCC. 2025. [The Global Stocktake (GST) NDC Dialogue 2025 - Roundtable 2](https://unfccc.int/event/annual-gst-ndc-dialogue-mandated-event-0). p. 6.
+
+- Centre for Economic Policy Research. 2025. [The Economic Consequences of The Second Trump Administration: A Preliminary Assessment](https://cepr.org/publications/books-and-reports/economic-consequences-second-trump-administration-preliminary). p. 202.
+
+- MIT Center for Energy and Environmental Policy Research. 2025. [Good Spillover, Bad Spillover: Industrial Policy, Trade, and the Political Economy of Decarbonization](https://ceepr.mit.edu/good-spillover-bad-spillover-industrial-policy-trade-and-the-political-economy-of-decarbonization/). p. 41.
+
+- UN, OECD, The World Bank, WTO and IMF. 2024. [Working Together for Better Climate Action: Carbon pricing, policy spillovers, and global climate goals](https://unctad.org/publication/working-together-better-climate-action). p. 60.
 
 - UK Parliament Select Committee Publications. 2024. [Written evidence submitted by UK Trade for Net Zero](https://committees.parliament.uk/writtenevidence/129843/pdf/).
 
-- World Bank. 2024. [World Development Report 2024: The Middle-Income Trap](https://hdl.handle.net/10986/41919).
+- World Bank. 2024. [World Development Report 2024: The Middle-Income Trap](https://hdl.handle.net/10986/41919). p. 272.
 
-- International Renewable Energy Agency. 2024. [Renewable energy and jobs: Annual review 2024](https://www.irena.org/Publications/2024/Oct/Renewable-energy-and-jobs-Annual-review-2024).
+- International Renewable Energy Agency. 2024. [Renewable energy and jobs: Annual review 2024](https://www.irena.org/Publications/2024/Oct/Renewable-energy-and-jobs-Annual-review-2024). p. 85.
 
-- World Trade Organization. 2023. [Trade Policy Tools for Climate Action](https://www.wto.org/english/res_e/publications_e/tptforclimataction_e.htm).
+- World Trade Organization. 2023. [Trade Policy Tools for Climate Action](https://www.wto.org/english/res_e/publications_e/tptforclimataction_e.htm). p. 49.
 
-- World Trade Organization. 2023. [Global Value Chain Development Report 2023](https://www.wto.org/english/res_e/publications_e/gvc_dev_rep23_e.htm).
+- World Trade Organization. 2023. [Global Value Chain Development Report 2023](https://www.wto.org/english/res_e/publications_e/gvc_dev_rep23_e.htm). p. 38.
 
 Source: [Altmetric](https://nature.altmetric.com/details/137703061/policy-documents) and [PlumX](https://plu.mx/plum/a/policy_citation?doi=10.1038/s41586-022-05316-6)
 
@@ -109,14 +115,14 @@ Source: World Bank. 2024. World Development Report 2024: The Middle-Income Trap.
 
 ## Twitter Thread
 
-> Excited to share new paper in [@nature](https://twitter.com/Nature?ref_src=twsrc%5Etfw) with [@JohnHelveston](https://twitter.com/JohnHelveston?ref_src=twsrc%5Etfw) and [@east_winds](https://twitter.com/east_winds?ref_src=twsrc%5Etfw) on “Quantifying the cost savings of global solar photovoltaic supply chains”.  
->   
-> Paper: <https://t.co/2DpBh4huDj>  
->   
-> pdf: <https://t.co/F7oPjA67LR>  
->   
-> Vis: <https://t.co/a8Q306vnbq>  
->   
+> Excited to share new paper in [@nature](https://twitter.com/Nature?ref_src=twsrc%5Etfw) with [@JohnHelveston](https://twitter.com/JohnHelveston?ref_src=twsrc%5Etfw) and [@east_winds](https://twitter.com/east_winds?ref_src=twsrc%5Etfw) on “Quantifying the cost savings of global solar photovoltaic supply chains”.\
+> \
+> Paper: <https://t.co/2DpBh4huDj>\
+> \
+> pdf: <https://t.co/F7oPjA67LR>\
+> \
+> Vis: <https://t.co/a8Q306vnbq>\
+> \
 > More: <https://t.co/OVmdOUHIfZ> [pic.twitter.com/oFg4hGf9YK](https://t.co/oFg4hGf9YK)
 >
 > — Gang He (@DrGangHe) [October 26, 2022](https://twitter.com/DrGangHe/status/1585303259975061504?ref_src=twsrc%5Etfw)

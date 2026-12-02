@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.11">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -15,10 +15,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -38,18 +41,19 @@ ul.task-list li input[type="checkbox"] {
 <meta name="quarto:offset" content="../../">
 <script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="../../site_libs/quarto-html/popper.min.js"></script>
 <script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-5947b73a06bce04bf1d622ae23e1ec5b.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-dark-20723c260624149940944109bbec0d15.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-5947b73a06bce04bf1d622ae23e1ec5b.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-849d3b85365a1725b7647c0c4b332f6e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../../site_libs/bootstrap/bootstrap-dark-849d3b85365a1725b7647c0c4b332f6e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="../../site_libs/bootstrap/bootstrap-849d3b85365a1725b7647c0c4b332f6e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-e7f2dad99ed83861c776ec3045760adc.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-dark-e7f2dad99ed83861c776ec3045760adc.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-e7f2dad99ed83861c776ec3045760adc.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -113,6 +117,8 @@ https://badge.dimensions.ai/
 <meta property="og:description" content="Globalized supply chains have saved solar installers in the U.S., Germany, and China $67B from 2008–2020, and solar prices will be 20–30% higher in 2030 if countries move to produce domestically.">
 <meta property="og:image" content="https://drganghe.github.io/posts/2022-10-nature-cost-savings-of-global-solar-pv-value-chains/featured.jpg">
 <meta property="og:site_name" content="Dr.&nbsp;Gang He">
+<meta property="og:image:height" content="492">
+<meta property="og:image:width" content="1070">
 <meta name="twitter:title" content="Quantifying the cost savings of global solar photovoltaic supply chains – Dr.&nbsp;Gang He">
 <meta name="twitter:description" content="Globalized supply chains have saved solar installers in the U.S., Germany, and China $67B from 2008–2020, and solar prices will be 20–30% higher in 2030 if countries move to produce domestically.">
 <meta name="twitter:image" content="https://drganghe.github.io/posts/2022-10-nature-cost-savings-of-global-solar-pv-value-chains/featured.jpg">
@@ -133,22 +139,20 @@ https://badge.dimensions.ai/
 <meta name="citation_firstpage" content="83">
 <meta name="citation_lastpage" content="87">
 <meta name="citation_journal_title" content="Nature">
-<meta name="citation_reference" content="citation_title=Quantifying the cost savings of global solar photovoltaic supply chains;,citation_author=John Helveston;,citation_author=Gang He;,citation_author=Michael Davidson;,citation_publication_date=2022;,citation_cover_date=2022;,citation_year=2022;,citation_issue=7938;,citation_doi=10.1038/s41586-022-05316-6;,citation_volume=612;,citation_journal_title=Nature;">
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="../../index.html">
     <span class="navbar-title">Dr.&nbsp;Gang He</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -274,6 +278,7 @@ https://badge.dimensions.ai/
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -282,7 +287,7 @@ https://badge.dimensions.ai/
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">On this page</h2>
    
   <ul>
@@ -297,7 +302,7 @@ https://badge.dimensions.ai/
 </nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -412,17 +417,20 @@ DOI: <a href="https://doi.org/10.1038/s41586-022-05316-6">10.1038/s41586-022-053
 <p><a href="https://mp.weixin.qq.com/s/CuyHGblyLcMfMo13VBXaFA">Nature Portfolio Chinese summary</a></p>
 <p>Notable policy citations:</p>
 <ul>
-<li><p>DIW Berlin. 2025. <a href="https://www.diw.de/de/diw_01.c.997094.de/publikationen/diskussionspapiere/2026_2153/non-price_criteria_in_renewable_energy_auctions_and_consequences_for_the_european_solar_pv_industry.html">Non-Price Criteria in Renewable Energy Auctions and Consequences for the European Solar PV Industry</a>.</p></li>
-<li><p>Harvard Belfer Center. 2025. <a href="https://www.belfercenter.org/research-analysis/sustaining-global-energy-transition">Sustaining the Global Energy Transition</a>.</p></li>
-<li><p>UNFCCC. 2025. <a href="https://unfccc.int/event/annual-gst-ndc-dialogue-mandated-event-0">The Global Stocktake (GST) NDC Dialogue 2025 - Roundtable 2</a>.</p></li>
-<li><p>Centre for Economic Policy Research. 2025. <a href="https://cepr.org/publications/books-and-reports/economic-consequences-second-trump-administration-preliminary">The Economic Consequences of The Second Trump Administration: A Preliminary Assessment</a>.</p></li>
-<li><p>MIT Center for Energy and Environmental Policy Research. 2025. <a href="https://ceepr.mit.edu/good-spillover-bad-spillover-industrial-policy-trade-and-the-political-economy-of-decarbonization/">Good Spillover, Bad Spillover: Industrial Policy, Trade, and the Political Economy of Decarbonization</a>.</p></li>
-<li><p>UN, OECD, The World Bank, WTO and IMF. 2024. <a href="https://unctad.org/publication/working-together-better-climate-action">Working Together for Better Climate Action: Carbon pricing, policy spillovers, and global climate goals</a>.</p></li>
+<li><p>UNCTAD. 2026. <a href="https://unctad.org/system/files/official-document/ditcinf2026d10_en.pdf">Global Trade Update 2026: Accelerating climate action requires trade cooperation</a>. p.&nbsp;12.</p></li>
+<li><p>World Trade Organization. 2026. <a href="https://www.wto.org/english/res_e/publications_e/world-trade-report-2026_e.htm">World Trade Report 2026: A critical juncture for the world trading system</a>. p.98.</p></li>
+<li><p>Bruegel. 2026. <a href="https://www.bruegel.org/working-paper/competitiveness-and-opportunities-european-clean-tech">Competitiveness and opportunities for European clean tech</a>. p.16.</p></li>
+<li><p>DIW Berlin. 2025. <a href="https://www.diw.de/de/diw_01.c.997094.de/publikationen/diskussionspapiere/2026_2153/non-price_criteria_in_renewable_energy_auctions_and_consequences_for_the_european_solar_pv_industry.html">Non-Price Criteria in Renewable Energy Auctions and Consequences for the European Solar PV Industry</a>. p.37.</p></li>
+<li><p>Harvard Belfer Center. 2025. <a href="https://www.belfercenter.org/research-analysis/sustaining-global-energy-transition">Sustaining the Global Energy Transition</a>. p.&nbsp;29.</p></li>
+<li><p>UNFCCC. 2025. <a href="https://unfccc.int/event/annual-gst-ndc-dialogue-mandated-event-0">The Global Stocktake (GST) NDC Dialogue 2025 - Roundtable 2</a>. p.&nbsp;6.</p></li>
+<li><p>Centre for Economic Policy Research. 2025. <a href="https://cepr.org/publications/books-and-reports/economic-consequences-second-trump-administration-preliminary">The Economic Consequences of The Second Trump Administration: A Preliminary Assessment</a>. p.&nbsp;202.</p></li>
+<li><p>MIT Center for Energy and Environmental Policy Research. 2025. <a href="https://ceepr.mit.edu/good-spillover-bad-spillover-industrial-policy-trade-and-the-political-economy-of-decarbonization/">Good Spillover, Bad Spillover: Industrial Policy, Trade, and the Political Economy of Decarbonization</a>. p.&nbsp;41.</p></li>
+<li><p>UN, OECD, The World Bank, WTO and IMF. 2024. <a href="https://unctad.org/publication/working-together-better-climate-action">Working Together for Better Climate Action: Carbon pricing, policy spillovers, and global climate goals</a>. p.&nbsp;60.</p></li>
 <li><p>UK Parliament Select Committee Publications. 2024. <a href="https://committees.parliament.uk/writtenevidence/129843/pdf/">Written evidence submitted by UK Trade for Net Zero</a>.</p></li>
-<li><p>World Bank. 2024. <a href="https://hdl.handle.net/10986/41919">World Development Report 2024: The Middle-Income Trap</a>.</p></li>
-<li><p>International Renewable Energy Agency. 2024. <a href="https://www.irena.org/Publications/2024/Oct/Renewable-energy-and-jobs-Annual-review-2024">Renewable energy and jobs: Annual review 2024</a>.</p></li>
-<li><p>World Trade Organization. 2023. <a href="https://www.wto.org/english/res_e/publications_e/tptforclimataction_e.htm">Trade Policy Tools for Climate Action</a>.</p></li>
-<li><p>World Trade Organization. 2023. <a href="https://www.wto.org/english/res_e/publications_e/gvc_dev_rep23_e.htm">Global Value Chain Development Report 2023</a>.</p></li>
+<li><p>World Bank. 2024. <a href="https://hdl.handle.net/10986/41919">World Development Report 2024: The Middle-Income Trap</a>. p.&nbsp;272.</p></li>
+<li><p>International Renewable Energy Agency. 2024. <a href="https://www.irena.org/Publications/2024/Oct/Renewable-energy-and-jobs-Annual-review-2024">Renewable energy and jobs: Annual review 2024</a>. p.&nbsp;85.</p></li>
+<li><p>World Trade Organization. 2023. <a href="https://www.wto.org/english/res_e/publications_e/tptforclimataction_e.htm">Trade Policy Tools for Climate Action</a>. p.&nbsp;49.</p></li>
+<li><p>World Trade Organization. 2023. <a href="https://www.wto.org/english/res_e/publications_e/gvc_dev_rep23_e.htm">Global Value Chain Development Report 2023</a>. p.&nbsp;38.</p></li>
 </ul>
 <p>Source: <a href="https://nature.altmetric.com/details/137703061/policy-documents">Altmetric</a> and <a href="https://plu.mx/plum/a/policy_citation?doi=10.1038/s41586-022-05316-6">PlumX</a></p>
 <script type="text/javascript" src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script><div class="altmetric-embed" data-badge-popover="right" data-badge-type="donut" data-doi="10.1038/s41586-022-05316-6"></div>
@@ -517,7 +525,7 @@ The following timeline from Researchsquare might provide a reference point when 
 
 </section>
 
-<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@article{paul_helveston2022,
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><div class="code-copy-outer-scaffold"><pre class="sourceCode quarto-appendix-bibtex code-with-copy"><code class="sourceCode bibtex">@article{paul_helveston2022,
   author = {Paul Helveston, John and He, Gang and R. Davidson, Michael},
   title = {Quantifying the Cost Savings of Global Solar Photovoltaic
     Supply Chains},
@@ -530,7 +538,7 @@ The following timeline from Researchsquare might provide a reference point when 
   doi = {10.1038/s41586-022-05316-6},
   langid = {en}
 }
-</code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-paul_helveston2022" class="csl-entry quarto-appendix-citeas" role="listitem">
+</code></pre><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-paul_helveston2022" class="csl-entry quarto-appendix-citeas" role="listitem">
 Paul Helveston, John, Gang He, and Michael R. Davidson. 2022.
 <span>“Quantifying the Cost Savings of Global Solar Photovoltaic Supply
 Chains.”</span> <em>Nature</em> 612 (7938): 83–87. <a href="https://doi.org/10.1038/s41586-022-05316-6">https://doi.org/10.1038/s41586-022-05316-6</a>.
@@ -609,11 +617,30 @@ Chains.”</span> <em>Nature</em> 612 (7938): 83–87. <a href="https://doi.org/
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
         var filterRegex = new RegExp("^(?:http:|https:)\/\/drganghe\.github\.io\/custom");
+      const newWindowLabel = "(opens in a new tab)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -627,8 +654,70 @@ Chains.”</span> <em>Nature</em> 612 (7938): 83–87. <a href="https://doi.org/
             if (link.getAttribute("rel") === null) {
               link.setAttribute("rel", "noopener");
             }
+            describeNewWindow(link);
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -642,6 +731,7 @@ Chains.”</span> <em>Nature</em> 612 (7938): 83–87. <a href="https://doi.org/
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -804,44 +894,54 @@ Chains.”</span> <em>Nature</em> 612 (7938): 83–87. <a href="https://doi.org/
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -939,6 +1039,9 @@ Chains.”</span> <em>Nature</em> 612 (7938): 83–87. <a href="https://doi.org/
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 <footer class="footer">
