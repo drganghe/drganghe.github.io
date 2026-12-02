@@ -308,8 +308,10 @@
   title: Load-aligned renewable siting reduces net-load stress and downstream flexibility needs
   path: "https://www.sciencedirect.com/science/article/abs/pii/S0360544226032160"
   journal: Energy
+  volume: 369
   pages: 143108
   doi: 10.1016/j.energy.2026.143108
+  shareit: "https://authors.elsevier.com/c/1oCzL1H~c~XBeW"
   github: "https://github.com/zhouzhou112/REX-Grid"
   categories: [2026, peer-reviewed, power-system, corresponding-author, AI, storage]
 

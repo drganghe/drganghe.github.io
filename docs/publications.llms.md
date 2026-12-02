@@ -197,9 +197,9 @@ Li, Jinkai, Jiexiao Ge\*, Peilin Tian, **Gang He**, Tao Mao, Zhanfeng Dong\*. 20
 
 Load-aligned renewable siting reduces net-load stress and downstream flexibility needs Zhou, Zhou, Guotian Cai\*, Yushu Chen, Shuai Nie, Wenjie Du, **Gang He**\* Nov 9, 2026
 
-Zhou, Zhou, Guotian Cai\*, Yushu Chen, Shuai Nie, Wenjie Du, **Gang He**\*. 2026. [Load-aligned renewable siting reduces net-load stress and downstream flexibility needs](https://www.sciencedirect.com/science/article/abs/pii/S0360544226032160). *Energy* : 143108. doi: [10.1016/j.energy.2026.143108](https://doi.org/10.1016/j.energy.2026.143108).
+Zhou, Zhou, Guotian Cai\*, Yushu Chen, Shuai Nie, Wenjie Du, **Gang He**\*. 2026. [Load-aligned renewable siting reduces net-load stress and downstream flexibility needs](https://www.sciencedirect.com/science/article/abs/pii/S0360544226032160). *Energy* 369: 143108. doi: [10.1016/j.energy.2026.143108](https://doi.org/10.1016/j.energy.2026.143108).
 
-[ GitHub](https://github.com/zhouzhou112/REX-Grid)
+[ SharedIt](https://authors.elsevier.com/c/1oCzL1H~c~XBeW) [ GitHub](https://github.com/zhouzhou112/REX-Grid)
 
 ------------------------------------------------------------------------
 
@@ -629,9 +629,9 @@ Li, Jinkai, Jiexiao Ge\*, Peilin Tian, **Gang He**, Tao Mao, Zhanfeng Dong\*. 20
 
 Load-aligned renewable siting reduces net-load stress and downstream flexibility needs Zhou, Zhou, Guotian Cai\*, Yushu Chen, Shuai Nie, Wenjie Du, **Gang He**\* Nov 9, 2026
 
-Zhou, Zhou, Guotian Cai\*, Yushu Chen, Shuai Nie, Wenjie Du, **Gang He**\*. 2026. [Load-aligned renewable siting reduces net-load stress and downstream flexibility needs](https://www.sciencedirect.com/science/article/abs/pii/S0360544226032160). *Energy* : 143108. doi: [10.1016/j.energy.2026.143108](https://doi.org/10.1016/j.energy.2026.143108).
+Zhou, Zhou, Guotian Cai\*, Yushu Chen, Shuai Nie, Wenjie Du, **Gang He**\*. 2026. [Load-aligned renewable siting reduces net-load stress and downstream flexibility needs](https://www.sciencedirect.com/science/article/abs/pii/S0360544226032160). *Energy* 369: 143108. doi: [10.1016/j.energy.2026.143108](https://doi.org/10.1016/j.energy.2026.143108).
 
-[ GitHub](https://github.com/zhouzhou112/REX-Grid)
+[ SharedIt](https://authors.elsevier.com/c/1oCzL1H~c~XBeW) [ GitHub](https://github.com/zhouzhou112/REX-Grid)
 
 ------------------------------------------------------------------------
 
