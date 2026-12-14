@@ -10,7 +10,7 @@ November 23, 2026
 
 > **WARNING:**
 >
-> Note: This navigator is a quick navigation and reference material for myself and does not replace or represent SPAR or RFCUNY guidance. Always follow the sponsor’s instructions and Baruch SPAR’s updated internal policies.
+> Note: This navigator is a quick navigation and reference material and does not replace or represent SPAR or RFCUNY guidance. Always follow the sponsor’s instructions and Baruch SPAR’s updated internal policies.
 
 [**Download PDF**](baruch-grant-navigator.pdf)
 
@@ -26,8 +26,8 @@ November 23, 2026
 
 - [1 · Find funding](#find-funding). Check sponsor fit, eligibility, and required approvals before committing to an application.
 - [2 · Develop & submit](#develop-submit). Prepare the proposal packet and approvals, using the Cayuse platform to route approvals, and submit the proposal using sponsor-specific platforms/procedures.
-- [3 · Set up period](#set-up-period). Activate the award, confirm OneRF access, and keep spending and reporting on track.
-- [4 · Award management](#award-management). Activate the award, confirm OneRF access, and keep spending and reporting on track.
+- [3 · Set up](#set-up-period). Legal review, budget approval, signing agreement, and setup accounts.
+- [4 · Manage award](#award-management). Activate the award, confirm OneRF access, and keep spending and reporting on track.
 - [5 · Close out](#close-out). Reconcile final expenses, complete sponsor reports, and archive the award record.
 
 ### A deadline to build around
