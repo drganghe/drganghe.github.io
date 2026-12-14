@@ -36,21 +36,38 @@ https://learn.microsoft.com/en-us/clarity/setup-and-installation/clarity-setup
     })(window, document, "clarity", "script", "ktfar1v3c9");
 </script>
 <!--  {{< include /files/includes/_adsense.qmd >}} -->
-<p>Find funding, route your proposal, manage your award in OneRF, and complete sponsor closeout. Note: This navigator is quick reference material for myself and does not replace or represent SPAR or RFCUNY guidance. Always follow the sponsor’s instructions and Baruch SPAR’s internal policies.</p>
-<p>Explore the lifecycle Find a resource</p>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Warning
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Note: This navigator is a quick navigation and reference material for myself and does not replace or represent SPAR or RFCUNY guidance. Always follow the sponsor’s instructions and Baruch SPAR’s updated internal policies.</p>
+</div>
+</div>
 <p><a href="baruch-grant-navigator.pdf" download="baruch-grant-navigator.pdf"><strong>Download PDF</strong></a></p>
 <section id="quick-links" class="level2">
 <h2 class="anchored" data-anchor-id="quick-links">Quick links</h2>
-<p><a href="https://spar.baruch.cuny.edu/" target="_blank" rel="noopener">SPAR</a> · <a href="https://www.rfcuny.org/" target="_blank" rel="noopener">RFCUNY</a> · <a href="https://cuny.app.cayuse.com/" target="_blank" rel="noopener">Cayuse</a> · <a href="https://wd108.myworkday.com/rfcuny/d/home.htmld" target="_blank" rel="noopener">OneRF</a></p>
-<p>Cayuse and OneRF require authorized sign-in.</p>
+<ul>
+<li><a href="https://spar.baruch.cuny.edu/" target="_blank" rel="noopener">SPAR</a>: Main page for Baruch’s Office of Sponsored Programs and Research, including funding, proposal preparation, and post-award administration.</li>
+<li><a href="https://cuny907.sharepoint.com/sites/SPAR" target="_blank" rel="noopener">SPAR SharePoint</a>: Internal Baruch SPAR SharePoint for forms, templates, recent grants, and internal guidance. CUNY credentials required.</li>
+<li><a href="https://cuny.app.cayuse.com/" target="_blank" rel="noopener">Cayuse</a>: Baruch’s internal proposal routing and approval platform. CUNY credentials required.</li>
+<li><a href="https://www.rfcuny.org/" target="_blank" rel="noopener">RFCUNY</a>: CUNY’s Research Foundation, which serves as the fiscal agent for many sponsored awards. Provides OneRF access and post-award administration.</li>
+<li><a href="https://wd108.myworkday.com/rfcuny/d/home.htmld" target="_blank" rel="noopener">OneRF</a>: RFCUNY’s Workday platform for grant transactions, reporting, and approvals. CUNY credentials required.</li>
+</ul>
 </section>
 <section id="grant-lifecycle" class="level2">
 <h2 class="anchored" data-anchor-id="grant-lifecycle">Grant lifecycle</h2>
 <ul>
 <li>1 · Find funding. Check sponsor fit, eligibility, and required approvals before committing to an application.</li>
-<li>2 · Develop &amp; submit. Prepare the budget and approvals, then route the complete package through SPAR.</li>
-<li>3 · Set up &amp; manage. Activate the award, confirm OneRF access, and keep spending and reporting on track.</li>
-<li>4 · Close out. Reconcile final expenses, complete sponsor reports, and archive the award record.</li>
+<li>2 · Develop &amp; submit. Prepare the proposal packet and approvals, using the Cayuse platform to route approvals, and submit the proposal using sponsor-specific platforms/procedures.</li>
+<li>3 · Set up period. Activate the award, confirm OneRF access, and keep spending and reporting on track.</li>
+<li>4 · Award management. Activate the award, confirm OneRF access, and keep spending and reporting on track.</li>
+<li>5 · Close out. Reconcile final expenses, complete sponsor reports, and archive the award record.</li>
 </ul>
 <section id="a-deadline-to-build-around" class="level3">
 <h3 class="anchored" data-anchor-id="a-deadline-to-build-around">A deadline to build around</h3>
@@ -63,6 +80,73 @@ https://learn.microsoft.com/en-us/clarity/setup-and-installation/clarity-setup
 <section id="working-in-onerf" class="level3">
 <h3 class="anchored" data-anchor-id="working-in-onerf">Working in OneRF?</h3>
 <p>Find steps for grant access, reporting, procurement, reimbursements, hiring, time and leave, and faculty effort. Open the OneRF workflows.</p>
+</section>
+</section>
+<section id="grant-roles" class="level2 preview-section">
+<h2 class="anchored" data-anchor-id="grant-roles">Who does what</h2>
+<p>How the PI, Baruch SPAR, and RFCUNY work together across the grant lifecycle.</p>
+<p>The <strong>principal investigator (PI)</strong> leads grant applications and awards management. <strong>SPAR</strong>, Baruch’s Office of Sponsored Programs and Research, coordinates campus review and award support. For awards administered by the <strong>Research Foundation of CUNY (RFCUNY)</strong>, RFCUNY handles fiscal administration.</p>
+<section id="how-the-three-roles-work-together" class="level3">
+<h3 class="anchored" data-anchor-id="how-the-three-roles-work-together">How the three roles work together</h3>
+<ul>
+<li><strong>PI and SPAR</strong>. Proposal materials, campus approvals, and award changes.</li>
+<li><strong>SPAR and RFCUNY</strong>. Award setup, institutional approvals, and administrative coordination.</li>
+<li><strong>PI and RFCUNY</strong>. OneRF transactions, hiring, procurement, reimbursement, and expense reconciliation.</li>
+</ul>
+</section>
+<section id="responsibilities-by-lifecycle-phase" class="level3">
+<h3 class="anchored" data-anchor-id="responsibilities-by-lifecycle-phase">Responsibilities by lifecycle phase</h3>
+<div class="grant-matrix" aria-label="Grant responsibilities by lifecycle phase" tabindex="0">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Phase</th>
+<th>PI · Project lead</th>
+<th>SPAR · Campus grants office</th>
+<th>RFCUNY · Fiscal administrator</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Find funding</strong></td>
+<td>Defines the project and checks fit with sponsor priorities.</td>
+<td>Helps identify opportunities and confirm eligibility, deadlines, and institutional requirements.</td>
+<td>Provides pre-award guidance when requested, such as budget or fiscal-agent information.</td>
+</tr>
+<tr class="even">
+<td><strong>Develop &amp; submit</strong></td>
+<td>Develops the narrative and budget justification, gathers attachments, and obtains required School approvals.</td>
+<td>Reviews the proposal and budget, coordinates campus routing, and facilitates authorized submission.</td>
+<td>Provides institutional or fiscal documentation when its role as fiscal agent requires it.</td>
+</tr>
+<tr class="odd">
+<td><strong>Set up period</strong></td>
+<td>Forwards award information to SPAR, waits for set-up confirmation and prepares for implementation.</td>
+<td>Coordinates award setup with RFCUNY, supports campus approvals.</td>
+<td>Establishes the award account, legal review, and sign the agreement.</td>
+</tr>
+<tr class="even">
+<td><strong>Manage award</strong></td>
+<td>Leads the work, oversees spending and deliverables, and initiates or approves assigned OneRF tasks.</td>
+<td>Supports route award changes.</td>
+<td>Administers OneRF, hiring, fiscal transactions, and coordinates financial reporting.</td>
+</tr>
+<tr class="odd">
+<td><strong>Close out</strong></td>
+<td>Reviews final charges and completes the sponsor’s technical or programmatic report.</td>
+<td>Coordinates campus closeout tasks and helps resolve outstanding approvals or documentation.</td>
+<td>Reconciles the account with input from the PI and SPAR. The RFCUNY project administrator prepares and submits the final financial report as required.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Confirm the assigned approvers and reporting requirements for your award with SPAR and your RFCUNY project administrator. <a href="https://spar.baruch.cuny.edu/propprep/" target="_blank" rel="noopener">SPAR proposal preparation</a> · <a href="https://spar.baruch.cuny.edu/postaward/" target="_blank" rel="noopener">SPAR post-award administration</a> · <a href="https://www.rfcuny.org/rfwebsite/principal-investigators/system-access-and-grant-role-assignments/" target="_blank" rel="noopener">RFCUNY grant roles</a> · <a href="https://www.rfcuny.org/rfwebsite/principal-investigators/manage-an-award/closing-out-an-award/" target="_blank" rel="noopener">RFCUNY closeout</a></p>
 </section>
 </section>
 <section id="find-funding" class="level2 preview-section">
@@ -119,18 +203,31 @@ https://learn.microsoft.com/en-us/clarity/setup-and-installation/clarity-setup
 <section id="route-and-confirm" class="level3">
 <h3 class="anchored" data-anchor-id="route-and-confirm">Route and confirm</h3>
 <p>Fill out the project information on <a href="https://cuny.app.cayuse.com/" target="_blank" rel="noopener">Cayuse</a>, including required compliance materials, announcement link, final technical components, and final budget plus justification, routing chair and dean signatures through <a href="https://cuny.app.cayuse.com/" target="_blank" rel="noopener">Cayuse</a>. Address any review questions with SPAR and save the final submitted package, receipt, and any sponsor tracking identifier.</p>
+</section>
+<section id="submit-the-proposal" class="level3">
+<h3 class="anchored" data-anchor-id="submit-the-proposal">Submit the proposal</h3>
+<p>PI should submit the proposal through the sponsor’s portal or submission process, or SPAR will submit on behalf of the PI if required, for example, NSF/DOE/NIH proposals. Confirm submission and save the receipt, tracking number, and any sponsor correspondence.</p>
 <p><a href="https://spar.baruch.cuny.edu/propprep/" target="_blank" rel="noopener">Proposal Preparation and Submission</a> · <a href="https://spar.baruch.cuny.edu/frequently-used-docus-and-forms/" target="_blank" rel="noopener">SPAR Forms</a> · Set up &amp; manage</p>
 </section>
 </section>
-<section id="set-up-manage" class="level2 preview-section">
-<h2 class="anchored" data-anchor-id="set-up-manage">3 · Set up &amp; manage</h2>
+<section id="set-up-period" class="level2 preview-section">
+<h2 class="anchored" data-anchor-id="set-up-period">3 · Set up period</h2>
+<p>A waiting period from award notice to active project operations.</p>
+<ol type="1">
+<li>Send the award notice, terms, and contract to SPAR.</li>
+<li>SPAR will work with RFCUNY to set up the award in OneRF and confirm the PI’s role and access.</li>
+<li>RFCUNY will review the award terms and confirm the budget, sign the contract, and establish the award account.</li>
+<li>SPAR will inform PI of the final confirmation of the established award.</li>
+</ol>
+<p>This period may take several weeks, depending on the sponsor, the award type, and the complexity of the budget and terms. Use this time to plan for hiring, and prepare for implementation and deliverables.</p>
+</section>
+<section id="award-management" class="level2 preview-section">
+<h2 class="anchored" data-anchor-id="award-management">4 · Award management</h2>
 <p>Move from award notice to active project operations.</p>
 <section id="start-the-award" class="level3">
 <h3 class="anchored" data-anchor-id="start-the-award">Start the award</h3>
 <ol type="1">
-<li>Send the award notice, terms, and approved scope and budget to SPAR. Confirm the fiscal agent and campus and RFCUNY contacts. Ask how any unsigned agreement or award condition will be resolved.</li>
-<li>Record the performance and budget periods, award restrictions, deliverables, required approvals, and reporting dates. Confirm the approved budget and commitments such as effort, cost share, and subawards.</li>
-<li>For an RFCUNY-managed award, confirm the grant is set up and available in OneRF. Check grant identifiers, dates, budget lines, and role access before creating charges. Ask SPAR about the formal forward funding process if spending is needed before setup.</li>
+<li>Confirm the grant is set up and available in OneRF. Check grant identifiers, dates, budget lines, and role access before creating charges. Ask SPAR about the formal forward funding process if spending is needed before setup.</li>
 <li>Assign owners for purchases, payroll, effort certification, subrecipient monitoring, and reports. Save the governing award documents and approval records in an appropriate project location.</li>
 </ol>
 <p><a href="https://spar.baruch.cuny.edu/postaward/" target="_blank" rel="noopener">SPAR Post-award Administration</a> · <a href="https://spar.baruch.cuny.edu/forwardfunding/" target="_blank" rel="noopener">SPAR Forward Funding</a> · <a href="https://www.rfcuny.org/RFWebsite/principal-investigators/manage-an-award/" target="_blank" rel="noopener">RFCUNY Manage an Award</a></p>
@@ -151,7 +248,7 @@ https://learn.microsoft.com/en-us/clarity/setup-and-installation/clarity-setup
 </section>
 </section>
 <section id="close-out" class="level2 preview-section">
-<h2 class="anchored" data-anchor-id="close-out">4 · Close out</h2>
+<h2 class="anchored" data-anchor-id="close-out">5 · Close out</h2>
 <p>Finish the work, reconcile the award, and preserve the submission record.</p>
 <section id="before-the-project-ends" class="level3">
 <h3 class="anchored" data-anchor-id="before-the-project-ends">Before the project ends</h3>
@@ -288,67 +385,6 @@ Tip
 <h3 class="anchored" data-anchor-id="onerf-help">Get help with a transaction</h3>
 <p>Check the transaction and OneRF notifications for the action or approver holding it up. If the issue is unresolved, open a Help case and include your role, grant ID, transaction or report name, reference number, and the error or current status. Flag time-sensitive payroll or payment issues. Use approved channels for sensitive supporting records.</p>
 <p><a href="https://www.rfcuny.org/RfWebsite/resources/one-rf-information-hub/" target="_blank" rel="noopener">OneRF Information Hub</a> · Resource directory</p>
-</section>
-</section>
-<section id="grant-roles" class="level2 preview-section">
-<h2 class="anchored" data-anchor-id="grant-roles">Who does what</h2>
-<p>How the PI, Baruch SPAR, and RFCUNY work together across the grant lifecycle.</p>
-<p>The <strong>principal investigator (PI)</strong> leads the project. <strong>SPAR</strong>, Baruch’s Office of Sponsored Programs and Research, coordinates campus review and award support. For awards administered by the <strong>Research Foundation of CUNY (RFCUNY)</strong>, RFCUNY handles fiscal administration.</p>
-<section id="how-the-three-roles-work-together" class="level3">
-<h3 class="anchored" data-anchor-id="how-the-three-roles-work-together">How the three roles work together</h3>
-<ul>
-<li><strong>PI and SPAR</strong>. Proposal materials, campus approvals, and award changes.</li>
-<li><strong>SPAR and RFCUNY</strong>. Award setup, institutional approvals, and administrative coordination.</li>
-<li><strong>PI and RFCUNY</strong>. OneRF transactions, financial questions, and expense reconciliation.</li>
-</ul>
-</section>
-<section id="responsibilities-by-lifecycle-phase" class="level3">
-<h3 class="anchored" data-anchor-id="responsibilities-by-lifecycle-phase">Responsibilities by lifecycle phase</h3>
-<div class="grant-matrix" aria-label="Grant responsibilities by lifecycle phase" tabindex="0">
-<table class="caption-top table">
-<colgroup>
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Phase</th>
-<th>PI · Project lead</th>
-<th>SPAR · Campus grants office</th>
-<th>RFCUNY · Fiscal administrator</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><strong>Find funding</strong></td>
-<td>Defines the project and checks fit with sponsor priorities.</td>
-<td>Helps identify opportunities and confirm eligibility, deadlines, and institutional requirements.</td>
-<td>Provides pre-award guidance when requested, such as budget or fiscal-agent information.</td>
-</tr>
-<tr class="even">
-<td><strong>Develop &amp; submit</strong></td>
-<td>Drafts the narrative and budget justification, gathers attachments, and obtains required School approvals.</td>
-<td>Reviews the proposal and budget, coordinates campus routing, and facilitates authorized submission.</td>
-<td>Provides institutional or fiscal documentation when its role as fiscal agent requires it.</td>
-</tr>
-<tr class="odd">
-<td><strong>Set up &amp; manage</strong></td>
-<td>Leads the work, oversees spending and deliverables, and initiates or approves assigned OneRF tasks.</td>
-<td>Coordinates award setup with RFCUNY, supports campus approvals, and helps route award changes.</td>
-<td>Establishes the award account, administers OneRF and fiscal transactions, and coordinates financial reporting.</td>
-</tr>
-<tr class="even">
-<td><strong>Close out</strong></td>
-<td>Reviews final charges and completes the sponsor’s technical or programmatic report.</td>
-<td>Coordinates campus closeout tasks and helps resolve outstanding approvals or documentation.</td>
-<td>Reconciles the account with input from the PI and SPAR. The RFCUNY project administrator prepares and submits the final financial report as required.</td>
-</tr>
-</tbody>
-</table>
-</div>
-<p>Confirm the assigned approvers and reporting requirements for your award with SPAR and your RFCUNY project administrator. <a href="https://spar.baruch.cuny.edu/propprep/" target="_blank" rel="noopener">SPAR proposal preparation</a> · <a href="https://spar.baruch.cuny.edu/postaward/" target="_blank" rel="noopener">SPAR post-award administration</a> · <a href="https://www.rfcuny.org/rfwebsite/principal-investigators/system-access-and-grant-role-assignments/" target="_blank" rel="noopener">RFCUNY grant roles</a> · <a href="https://www.rfcuny.org/rfwebsite/principal-investigators/manage-an-award/closing-out-an-award/" target="_blank" rel="noopener">RFCUNY closeout</a></p>
 </section>
 </section>
 <section id="resource-directory" class="level2 preview-section">
@@ -954,7 +990,6 @@ Tip
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
 </section>
-<p>Last updated: November 23, 2026.</p>
 <!--Include social share buttons-->
 <!-- 
 AddToAny check more: https://www.addtoany.com/buttons/for/website 

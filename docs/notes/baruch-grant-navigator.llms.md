@@ -8,24 +8,27 @@ Published
 
 November 23, 2026
 
-Find funding, route your proposal, manage your award in OneRF, and complete sponsor closeout. Note: This navigator is quick reference material for myself and does not replace or represent SPAR or RFCUNY guidance. Always follow the sponsor’s instructions and Baruch SPAR’s internal policies.
-
-[Explore the lifecycle](#grant-lifecycle) [Find a resource](#resource-directory)
+> **WARNING:**
+>
+> Note: This navigator is a quick navigation and reference material for myself and does not replace or represent SPAR or RFCUNY guidance. Always follow the sponsor’s instructions and Baruch SPAR’s updated internal policies.
 
 [**Download PDF**](baruch-grant-navigator.pdf)
 
 ## Quick links
 
-[SPAR](https://spar.baruch.cuny.edu/) · [RFCUNY](https://www.rfcuny.org/) · [Cayuse](https://cuny.app.cayuse.com/) · [OneRF](https://wd108.myworkday.com/rfcuny/d/home.htmld)
-
-Cayuse and OneRF require authorized sign-in.
+- [SPAR](https://spar.baruch.cuny.edu/): Main page for Baruch’s Office of Sponsored Programs and Research, including funding, proposal preparation, and post-award administration.
+- [SPAR SharePoint](https://cuny907.sharepoint.com/sites/SPAR): Internal Baruch SPAR SharePoint for forms, templates, recent grants, and internal guidance. CUNY credentials required.
+- [Cayuse](https://cuny.app.cayuse.com/): Baruch’s internal proposal routing and approval platform. CUNY credentials required.
+- [RFCUNY](https://www.rfcuny.org/): CUNY’s Research Foundation, which serves as the fiscal agent for many sponsored awards. Provides OneRF access and post-award administration.
+- [OneRF](https://wd108.myworkday.com/rfcuny/d/home.htmld): RFCUNY’s Workday platform for grant transactions, reporting, and approvals. CUNY credentials required.
 
 ## Grant lifecycle
 
 - [1 · Find funding](#find-funding). Check sponsor fit, eligibility, and required approvals before committing to an application.
-- [2 · Develop & submit](#develop-submit). Prepare the budget and approvals, then route the complete package through SPAR.
-- [3 · Set up & manage](#set-up-manage). Activate the award, confirm OneRF access, and keep spending and reporting on track.
-- [4 · Close out](#close-out). Reconcile final expenses, complete sponsor reports, and archive the award record.
+- [2 · Develop & submit](#develop-submit). Prepare the proposal packet and approvals, using the Cayuse platform to route approvals, and submit the proposal using sponsor-specific platforms/procedures.
+- [3 · Set up period](#set-up-period). Activate the award, confirm OneRF access, and keep spending and reporting on track.
+- [4 · Award management](#award-management). Activate the award, confirm OneRF access, and keep spending and reporting on track.
+- [5 · Close out](#close-out). Reconcile final expenses, complete sponsor reports, and archive the award record.
 
 ### A deadline to build around
 
@@ -38,6 +41,30 @@ See how the principal investigator, SPAR, and RFCUNY coordinate at each phase. [
 ### Working in OneRF?
 
 Find steps for grant access, reporting, procurement, reimbursements, hiring, time and leave, and faculty effort. [Open the OneRF workflows](#onerf-workflows).
+
+## Who does what
+
+How the PI, Baruch SPAR, and RFCUNY work together across the grant lifecycle.
+
+The **principal investigator (PI)** leads grant applications and awards management. **SPAR**, Baruch’s Office of Sponsored Programs and Research, coordinates campus review and award support. For awards administered by the **Research Foundation of CUNY (RFCUNY)**, RFCUNY handles fiscal administration.
+
+### How the three roles work together
+
+- **PI and SPAR**. Proposal materials, campus approvals, and award changes.
+- **SPAR and RFCUNY**. Award setup, institutional approvals, and administrative coordination.
+- **PI and RFCUNY**. OneRF transactions, hiring, procurement, reimbursement, and expense reconciliation.
+
+### Responsibilities by lifecycle phase
+
+| Phase | PI · Project lead | SPAR · Campus grants office | RFCUNY · Fiscal administrator |
+|----|----|----|----|
+| **Find funding** | Defines the project and checks fit with sponsor priorities. | Helps identify opportunities and confirm eligibility, deadlines, and institutional requirements. | Provides pre-award guidance when requested, such as budget or fiscal-agent information. |
+| **Develop & submit** | Develops the narrative and budget justification, gathers attachments, and obtains required School approvals. | Reviews the proposal and budget, coordinates campus routing, and facilitates authorized submission. | Provides institutional or fiscal documentation when its role as fiscal agent requires it. |
+| **Set up period** | Forwards award information to SPAR, waits for set-up confirmation and prepares for implementation. | Coordinates award setup with RFCUNY, supports campus approvals. | Establishes the award account, legal review, and sign the agreement. |
+| **Manage award** | Leads the work, oversees spending and deliverables, and initiates or approves assigned OneRF tasks. | Supports route award changes. | Administers OneRF, hiring, fiscal transactions, and coordinates financial reporting. |
+| **Close out** | Reviews final charges and completes the sponsor’s technical or programmatic report. | Coordinates campus closeout tasks and helps resolve outstanding approvals or documentation. | Reconciles the account with input from the PI and SPAR. The RFCUNY project administrator prepares and submits the final financial report as required. |
+
+Confirm the assigned approvers and reporting requirements for your award with SPAR and your RFCUNY project administrator. [SPAR proposal preparation](https://spar.baruch.cuny.edu/propprep/) · [SPAR post-award administration](https://spar.baruch.cuny.edu/postaward/) · [RFCUNY grant roles](https://www.rfcuny.org/rfwebsite/principal-investigators/system-access-and-grant-role-assignments/) · [RFCUNY closeout](https://www.rfcuny.org/rfwebsite/principal-investigators/manage-an-award/closing-out-an-award/)
 
 ## 1 · Find funding
 
@@ -87,18 +114,31 @@ Send SPAR the sponsor announcement and submission details early. Confirm who wil
 
 Fill out the project information on [Cayuse](https://cuny.app.cayuse.com/), including required compliance materials, announcement link, final technical components, and final budget plus justification, routing chair and dean signatures through [Cayuse](https://cuny.app.cayuse.com/). Address any review questions with SPAR and save the final submitted package, receipt, and any sponsor tracking identifier.
 
-[Proposal Preparation and Submission](https://spar.baruch.cuny.edu/propprep/) · [SPAR Forms](https://spar.baruch.cuny.edu/frequently-used-docus-and-forms/) · [Set up & manage](#set-up-manage)
+### Submit the proposal
 
-## 3 · Set up & manage
+PI should submit the proposal through the sponsor’s portal or submission process, or SPAR will submit on behalf of the PI if required, for example, NSF/DOE/NIH proposals. Confirm submission and save the receipt, tracking number, and any sponsor correspondence.
+
+[Proposal Preparation and Submission](https://spar.baruch.cuny.edu/propprep/) · [SPAR Forms](https://spar.baruch.cuny.edu/frequently-used-docus-and-forms/) · [Set up & manage](#set-up-period)
+
+## 3 · Set up period
+
+A waiting period from award notice to active project operations.
+
+1.  Send the award notice, terms, and contract to SPAR.
+2.  SPAR will work with RFCUNY to set up the award in OneRF and confirm the PI’s role and access.
+3.  RFCUNY will review the award terms and confirm the budget, sign the contract, and establish the award account.
+4.  SPAR will inform PI of the final confirmation of the established award.
+
+This period may take several weeks, depending on the sponsor, the award type, and the complexity of the budget and terms. Use this time to plan for hiring, and prepare for implementation and deliverables.
+
+## 4 · Award management
 
 Move from award notice to active project operations.
 
 ### Start the award
 
-1.  Send the award notice, terms, and approved scope and budget to SPAR. Confirm the fiscal agent and campus and RFCUNY contacts. Ask how any unsigned agreement or award condition will be resolved.
-2.  Record the performance and budget periods, award restrictions, deliverables, required approvals, and reporting dates. Confirm the approved budget and commitments such as effort, cost share, and subawards.
-3.  For an RFCUNY-managed award, confirm the grant is set up and available in OneRF. Check grant identifiers, dates, budget lines, and role access before creating charges. Ask SPAR about the formal forward funding process if spending is needed before setup.
-4.  Assign owners for purchases, payroll, effort certification, subrecipient monitoring, and reports. Save the governing award documents and approval records in an appropriate project location.
+1.  Confirm the grant is set up and available in OneRF. Check grant identifiers, dates, budget lines, and role access before creating charges. Ask SPAR about the formal forward funding process if spending is needed before setup.
+2.  Assign owners for purchases, payroll, effort certification, subrecipient monitoring, and reports. Save the governing award documents and approval records in an appropriate project location.
 
 [SPAR Post-award Administration](https://spar.baruch.cuny.edu/postaward/) · [SPAR Forward Funding](https://spar.baruch.cuny.edu/forwardfunding/) · [RFCUNY Manage an Award](https://www.rfcuny.org/RFWebsite/principal-investigators/manage-an-award/)
 
@@ -115,7 +155,7 @@ Consult SPAR and your RFCUNY project administrator for rebudgeting, changes in s
 
 [RFCUNY System Access and Grant Role Assignments](https://www.rfcuny.org/rfwebsite/principal-investigators/system-access-and-grant-role-assignments/) · [Subaward Guidance](https://www.rfcuny.org/RfWebsite/principal-investigators/manage-an-award/understanding-amending-a-subaward/) · [OneRF workflows](#onerf-workflows) · [Close out](#close-out)
 
-## 4 · Close out
+## 5 · Close out
 
 Finish the work, reconcile the award, and preserve the submission record.
 
@@ -224,29 +264,6 @@ Check the transaction and OneRF notifications for the action or approver holding
 
 [OneRF Information Hub](https://www.rfcuny.org/RfWebsite/resources/one-rf-information-hub/) · [Resource directory](#resource-directory)
 
-## Who does what
-
-How the PI, Baruch SPAR, and RFCUNY work together across the grant lifecycle.
-
-The **principal investigator (PI)** leads the project. **SPAR**, Baruch’s Office of Sponsored Programs and Research, coordinates campus review and award support. For awards administered by the **Research Foundation of CUNY (RFCUNY)**, RFCUNY handles fiscal administration.
-
-### How the three roles work together
-
-- **PI and SPAR**. Proposal materials, campus approvals, and award changes.
-- **SPAR and RFCUNY**. Award setup, institutional approvals, and administrative coordination.
-- **PI and RFCUNY**. OneRF transactions, financial questions, and expense reconciliation.
-
-### Responsibilities by lifecycle phase
-
-| Phase | PI · Project lead | SPAR · Campus grants office | RFCUNY · Fiscal administrator |
-|----|----|----|----|
-| **Find funding** | Defines the project and checks fit with sponsor priorities. | Helps identify opportunities and confirm eligibility, deadlines, and institutional requirements. | Provides pre-award guidance when requested, such as budget or fiscal-agent information. |
-| **Develop & submit** | Drafts the narrative and budget justification, gathers attachments, and obtains required School approvals. | Reviews the proposal and budget, coordinates campus routing, and facilitates authorized submission. | Provides institutional or fiscal documentation when its role as fiscal agent requires it. |
-| **Set up & manage** | Leads the work, oversees spending and deliverables, and initiates or approves assigned OneRF tasks. | Coordinates award setup with RFCUNY, supports campus approvals, and helps route award changes. | Establishes the award account, administers OneRF and fiscal transactions, and coordinates financial reporting. |
-| **Close out** | Reviews final charges and completes the sponsor’s technical or programmatic report. | Coordinates campus closeout tasks and helps resolve outstanding approvals or documentation. | Reconciles the account with input from the PI and SPAR. The RFCUNY project administrator prepares and submits the final financial report as required. |
-
-Confirm the assigned approvers and reporting requirements for your award with SPAR and your RFCUNY project administrator. [SPAR proposal preparation](https://spar.baruch.cuny.edu/propprep/) · [SPAR post-award administration](https://spar.baruch.cuny.edu/postaward/) · [RFCUNY grant roles](https://www.rfcuny.org/rfwebsite/principal-investigators/system-access-and-grant-role-assignments/) · [RFCUNY closeout](https://www.rfcuny.org/rfwebsite/principal-investigators/manage-an-award/closing-out-an-award/)
-
 ## Resource directory
 
 Search official Baruch and RFCUNY resources by task, grant phase, or publisher.
@@ -289,5 +306,3 @@ Links reviewed November 22, 2026. Resource links open in a new tab. Pivot, OneRF
 | [Subaward guidance](https://www.rfcuny.org/RfWebsite/principal-investigators/manage-an-award/understanding-amending-a-subaward/) | RFCUNY | Develop & submit; Set up & manage; Close out | Subaward documentation and amendments |
 | [Closing Out an Award](https://www.rfcuny.org/rfwebsite/principal-investigators/manage-an-award/closing-out-an-award/) | RFCUNY | Close out | Final technical and financial reporting responsibilities |
 | [Closeout FAQs](https://www.rfcuny.org/rfwebsite/principal-investigators/manage-an-award/closing-out-an-award/closing-out-an-award-faqs/) | RFCUNY | Close out | Final expenses, discrepancies and extensions |
-
-Last updated: November 23, 2026.

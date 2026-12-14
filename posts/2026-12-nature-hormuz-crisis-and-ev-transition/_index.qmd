@@ -1,0 +1,81 @@
+---
+title: "How the oil crisis is reshaping the electric vehicle transition"
+description: "Technology has made rapid electrification possible, but political and industrial choices being made now will determine its pace, cost, and benefits."
+subtitle: "*Nature*"
+author: 
+  - name: Hengrui Liu
+  - name: Gang He
+  - name: John Pual Helveston
+  - name: Elizabeth J. Wilson
+date: "2026-12-16"
+categories: [paper]
+image: "fig-2.png"
+citation:
+  type: article-journal
+  container-title: "Nature"
+  doi: "10.1038/d41586-026-04032-9"
+  available-date: "2026-12-16"
+  issued: "2026-12-16"
+  volume: 660
+#  issue: 
+  page: 988-991
+  url: https://www.nature.com/articles/d41586-026-04032-9
+google-scholar: true
+css: /custom.css
+---
+
+<!--Include academic icons or buttons-->
+
+{{< include /files/includes/_academic.qmd >}}
+
+::: {.callout-warning}
+## Online Version
+Title: **How the oil crisis is reshaping the electric vehicle transition**
+
+Technology has made rapid electrification possible, but political and industrial choices being made now will determine its pace, cost, and benefits.      
+:::
+
+[![Cover page of the paper](cover-page.png){fig-align="center" width="80%"}](https://www.nature.com/articles/d41586-026-04032-9)
+
+
+::: {.callout-note}
+## Paper
+How the oil crisis is reshaping the electric vehicle transition   
+Hengrui Liu, **Gang He**\*, John Pual Helveston, and Elizabeth J. Wilson\*   
+*Nature* (2026)   
+DOI: [10.1038/d41586-026-04032-9](https://doi.org/10.1038/d41586-026-04032-9)    
+:::
+
+## Summary
+
+The Strait of Hormuz exposes the risk of global oil dependence. The latest intersection of oil shock and EV transformation points toward a different future. The question is no longer if the world build EVs, or if governments can convince consumers to buy them. It has evolved to questions balancing international trade, energy security, and affordability as governments and businesses craft industrial policies to ensure access to clean technologies without undermining domestic industrial competitiveness and economic growth.
+
+
+![Figure 1: EV sales outside of China](fig-1.png)
+
+![Figure 2: China's central role in EV adoption](fig-2.png){fig-align="center" width="80%"}
+
+
+
+## Links
+
+Published [paper](https://www.nature.com/articles/d41586-026-04032-9)
+
+Preprint [pdf](/files/papers/2026-nature-ev-transition.pdf)
+
+Press [release](https://deeppolicylab.github.io/news/2026-12-16-nature-hormuz-crisis-ev-transition.html)
+
+Supplementary information [pdf](https://media.nature.com/original/magazine-assets/d41586-026-04032-9/51274736)
+
+
+```{=html}
+<script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script><span class="__dimensions_badge_embed__" data-doi="10.1038/d41586-026-04032-9" data-hide-zero-citations="true" data-style="small_circle"></span> 
+<script type="text/javascript" src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script><div class="altmetric-embed" data-badge-popover="right" data-badge-type="donut" data-doi="10.1038/d41586-026-04032-9"></div>
+```
+
+
+
+<!--Include social share buttons-->
+
+{{< include /files/includes/_socialshare.qmd >}}
+

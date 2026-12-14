@@ -35,7 +35,7 @@ Title: **China reins in the spiralling construction costs of nuclear power — w
 Strengthening regulations and domestic supply chains could be key to making nuclear power more economically viable.      
 :::
 
-[![Cover page of the paper](cover-page.png){fig-align="center" width="80%"}](https://www.nature.com/articles/d41586-025-02341-z)
+[![Cover page of the paper](cover-page.webp){fig-align="center" width="80%"}](https://www.nature.com/articles/d41586-025-02341-z)
 
 
 ::: {.callout-note}

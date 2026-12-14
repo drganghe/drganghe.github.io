@@ -28,7 +28,7 @@ July 28, 2025
 >
 > Strengthening regulations and domestic supply chains could be key to making nuclear power more economically viable.
 
-[![](cover-page.png)](https://www.nature.com/articles/d41586-025-02341-z)
+[![](cover-page.webp)](https://www.nature.com/articles/d41586-025-02341-z)
 
 Cover page of the paper
 
@@ -102,8 +102,6 @@ Source: The New York Times, October 23, 2025, How China Raced Ahead of the U.S. 
 ## LinkedIn
 
 [Gang He](https://www.linkedin.com/in/hegang?trk=public_post_embed_feed-actor-name)
-
-Energy and Climate Scholar, Researcher, and Teacher; Associate Professor, CUNY Baruch College; Director, DEEP Energy and Climate Policy Lab
 
 1y Edited
 
