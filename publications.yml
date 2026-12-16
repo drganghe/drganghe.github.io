@@ -1,4 +1,19 @@
 - section: Selected Work
+  authors: "Liu, Hengrui, **Gang He**\\*, John Paul Helveston, Elizabeth J. Wilson\\*"
+  year: 2026
+  date: 2026-12-16
+  title: How the oil crisis is reshaping the electric vehicle transition
+  path: "https://drganghe.github.io/posts/2026-12-nature-hormuz-crisis-and-ev-transition/index.html"
+  journal: Nature
+  volume: 660
+  pages: 988-991
+  doi: 10.1038/d41586-026-04032-9
+  preprint: "https://drganghe.github.io/files/papers/2026-nature-ev-transition.pdf"
+  shareit: "https://rdcu.be/oUWUje2yVQPa"
+  supplemental: "https://media.nature.com/original/magazine-assets/d41586-026-04032-9/54099430"
+  categories: [2026, selected, corresponding-author, nature-series, ev, supply-chain, united-states, china, europe]
+
+- section: Selected Work
   authors: "Luo, Kaifang, Yun Li, Guochao Chen, Minghao Qiu, Froylan E. Sifuentes, Hongliang Zhang\\*, **Gang He**\\*"
   year: 2026
   date: 2026-10-29
@@ -312,6 +327,7 @@
   pages: 143108
   doi: 10.1016/j.energy.2026.143108
   shareit: "https://authors.elsevier.com/c/1oCzL1H~c~XBeW"
+  supplemental: "https://ars.els-cdn.com/content/image/1-s2.0-S0360544226032160-mmc1.pdf"
   github: "https://github.com/zhouzhou112/REX-Grid"
   categories: [2026, peer-reviewed, power-system, corresponding-author, AI, storage]
 

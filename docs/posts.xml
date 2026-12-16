@@ -15,7 +15,127 @@
 <link>https://drganghe.github.io/posts.html</link>
 </image>
 <generator>quarto-1.11.9</generator>
-<lastBuildDate>Thu, 29 Oct 2026 04:00:00 GMT</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 05:00:00 GMT</lastBuildDate>
+<item>
+  <title>How the oil crisis is reshaping the electric vehicle transition</title>
+  <dc:creator>Hengrui Liu</dc:creator>
+  <dc:creator>Gang He</dc:creator>
+  <dc:creator>John Paul Helveston</dc:creator>
+  <dc:creator>Elizabeth J. Wilson</dc:creator>
+  <link>https://drganghe.github.io/posts/2026-12-nature-hormuz-crisis-and-ev-transition/</link>
+  <description><![CDATA[ 
+
+
+
+
+<!--Include academic icons or buttons-->
+<!-- 
+Load Academicons v1: https://jpswalsh.github.io/academicons/
+-->
+<p><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css"></p>
+<p><link rel="stylesheet" href="http://maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css"></p>
+<!---
+The following code are needed to show dimension citation and altmetrics.
+https://api.altmetric.com/embeds.html
+https://badge.dimensions.ai/
+--->
+<script type="text/javascript" src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<script async="" src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+<script type="text/javascript" src="//cdn.plu.mx/widget-popup.js"></script>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Paper
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>How the oil crisis is reshaping the electric vehicle transition<br>
+Hengrui Liu, <strong>Gang He</strong>*, John Paul Helveston, and Elizabeth J. Wilson*<br>
+<em>Nature</em> (2026)<br>
+DOI: <a href="https://doi.org/10.1038/d41586-026-04032-9">10.1038/d41586-026-04032-9</a></p>
+</div>
+</div>
+<section id="summary" class="level2">
+<h2 class="anchored" data-anchor-id="summary">Summary</h2>
+<p>When the Strait of Hormuz closed in late February, petrol, diesel, and gas prices skyrocketed. In the 1970s, governments responded to oil shocks by cutting demand (via fuel economy standards and speed limits) and stockpiling oil (via strategic petroleum reserves). This time, consumers have another option: they can buy EVs.</p>
+<p><strong>Import, integrate, or isolate</strong></p>
+<p>Analyzing EV sales and production across 63 markets, we identify three national strategies countries are adopting to navigate China’s dominant position in global EV manufacturing:</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://drganghe.github.io/posts/2026-12-nature-hormuz-crisis-and-ev-transition/fig-1.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 1: EV sales outside of China</figcaption>
+</figure>
+</div>
+<ul>
+<li>Import. Countries without a competitive auto industry (Australia, Uruguay, Argentina) import EVs, mostly from China, to cut oil dependence fast. Speed is the main advantage. The risk is depending on a small number of foreign suppliers for vehicles and batteries.<br>
+</li>
+<li>Integrate. Countries with an established auto manufacturing base (the EU, Thailand, Brazil, Indonesia, Malaysia) combine access to Chinese EVs, investment, and supply chains with efforts to build up local manufacturing. That includes Chinese-owned plants in France and Hungary, joint ventures in Spain and Italy, contract manufacturing in Austria, and technology sharing in Germany. The benefits aren’t automatic, though. Local assembly doesn’t guarantee skilled jobs, local suppliers, or real technology transfer.<br>
+</li>
+<li>Isolate. Countries that wall off their markets from Chinese EVs to protect domestic manufacturing. The United States is the clearest example (India has taken a similar path).</li>
+</ul>
+<p>The differences show up clearly in the sales data. EV sales rose 11% in China, 36% in Europe, and 74% in the rest of the world in the first half of 2026 compared to the first half of 2025. In the US, they fell 24%, mostly because of the loss of federal tax credits and other policy changes.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://drganghe.github.io/posts/2026-12-nature-hormuz-crisis-and-ev-transition/fig-4.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 1: EV sales change at different markets</figcaption>
+</figure>
+</div>
+<p>The Strait of Hormuz exposes the risk of global oil dependence. The latest intersection of oil shock and EV transformation points toward a different future. The question is no longer if the world build EVs, or if governments can convince consumers to buy them. It has evolved to questions balancing international trade, energy security, and affordability as governments and businesses craft industrial policies to ensure access to clean technologies without undermining domestic industrial competitiveness and economic growth.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://drganghe.github.io/posts/2026-12-nature-hormuz-crisis-and-ev-transition/fig-2.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 2: China’s central role in EV adoption</figcaption>
+</figure>
+</div>
+</section>
+<section id="links" class="level2">
+<h2 class="anchored" data-anchor-id="links">Links</h2>
+<p>Published <a href="https://www.nature.com/articles/d41586-026-04032-9">paper</a></p>
+<p>Preprint <a href="../../files/papers/2026-nature-ev-transition.pdf">pdf</a></p>
+<p>Press <a href="https://deeppolicylab.github.io/news/2026-12-16-nature-comment-ev-transition.html">release</a></p>
+<p>Supplementary information <a href="https://media.nature.com/original/magazine-assets/d41586-026-04032-9/54099430">pdf</a></p>
+<script async="" src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script><span class="__dimensions_badge_embed__" data-doi="10.1038/d41586-026-04032-9" data-hide-zero-citations="true" data-style="small_circle"></span> 
+<script type="text/javascript" src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script><div class="altmetric-embed" data-badge-popover="right" data-badge-type="donut" data-doi="10.1038/d41586-026-04032-9"></div>
+<!--Include social share buttons-->
+<!-- 
+AddToAny check more: https://www.addtoany.com/buttons/for/website 
+Using includes will make edits easier, will only need to add or remove button here if needed.
+https://quarto.org/docs/authoring/includes.html
+-->
+<div class="a2a_kit a2a_kit_size_32 a2a_default_style">
+<p><a class="a2a_dd" href="https://www.addtoany.com/share"></a> <a class="a2a_button_linkedin"></a> <a class="a2a_button_bluesky"></a> <a class="a2a_button_facebook"></a> <a class="a2a_button_whatsapp"></a> <a class="a2a_button_wechat"></a> <a class="a2a_button_sina_weibo"></a> <a class="a2a_button_copy_link"></a> <a class="a2a_button_email"></a></p>
+</div>
+<script async="" src="https://static.addtoany.com/menu/page.js"></script>
+
+
+</section>
+
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><div class="code-copy-outer-scaffold"><pre class="sourceCode quarto-appendix-bibtex code-with-copy"><code class="sourceCode bibtex">@article{liu2026,
+  author = {Liu, Hengrui and He, Gang and Paul Helveston, John and J.
+    Wilson, Elizabeth},
+  title = {How the Oil Crisis Is Reshaping the Electric Vehicle
+    Transition},
+  journal = {Nature},
+  volume = {660},
+  pages = {988-991},
+  date = {2026-12-16},
+  url = {https://www.nature.com/articles/d41586-026-04032-9},
+  doi = {10.1038/d41586-026-04032-9},
+  langid = {en}
+}
+</code></pre></div><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-liu2026" class="csl-entry quarto-appendix-citeas">
+Liu, Hengrui, Gang He, John Paul Helveston, and Elizabeth J. Wilson.
+2026. <span>“How the Oil Crisis Is Reshaping the Electric Vehicle
+Transition.”</span> <em>Nature</em> 660 (December): 988–91. <a href="https://doi.org/10.1038/d41586-026-04032-9">https://doi.org/10.1038/d41586-026-04032-9</a>.
+</div></div></section></div> ]]></description>
+  <category>paper</category>
+  <guid>https://drganghe.github.io/posts/2026-12-nature-hormuz-crisis-and-ev-transition/</guid>
+  <pubDate>Wed, 16 Dec 2026 05:00:00 GMT</pubDate>
+  <media:content url="https://drganghe.github.io/posts/2026-12-nature-hormuz-crisis-and-ev-transition/fig-2.png" medium="image" type="image/png" height="101" width="144"/>
+</item>
 <item>
   <title>Health and climate benefits of solar photovoltaics in Europe and the role of imports</title>
   <dc:creator>Kaifang Luo</dc:creator>
@@ -1618,15 +1738,6 @@ Power?”</span> <em>Nature</em> 643 (July): 1186–88. <a href="https://doi.org
   <guid>https://drganghe.github.io/posts/2025-07-nature-breaking-the-cost-curse-of-nuclear-power/</guid>
   <pubDate>Mon, 28 Jul 2025 04:00:00 GMT</pubDate>
   <media:content url="https://drganghe.github.io/posts/2025-07-nature-breaking-the-cost-curse-of-nuclear-power/fig1.png" medium="image" type="image/png" height="81" width="144"/>
-</item>
-<item>
-  <title>Macro-Energy Systems Speaker Series: Supply Chains in Energy Systems</title>
-  <link>https://drganghe.github.io/</link>
-  <description>Join us to discuss how macro-energy systems analysis can better capture critical supply chain risks.</description>
-  <category>event</category>
-  <guid>https://drganghe.github.io/</guid>
-  <pubDate>Tue, 01 Jul 2025 04:00:00 GMT</pubDate>
-  <media:content url="https://drganghe.github.io/files/flyers/20250701mes-supply-chains-flyer-small.png" medium="image" type="image/png" height="106" width="144"/>
 </item>
 </channel>
 </rss>

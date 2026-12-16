@@ -5,9 +5,17 @@ Total citations as of November 2026:
 - [Web of Science](https://www.webofscience.com/wos/author/record/N-4549-2013): 5,200+ (h-index = 33)
 - [Google Scholar](https://scholar.google.com/citations?user=vf90AuEAAAAJ): 8,000+ (h-index = 37, i10-index = 70)
 
-[ First Author (11)](#category=first-author) [\* Corresponding Author (29)](#category=corresponding-author) [![ESI Highly Cited Paper](./files/images/highly-cited-paper-badge.png) Highly Cited (6)](#category=highly-cited) [![ESI Hot Paper](./files/images/hot-paper-badge.png) Hot Paper (3)](#category=hot-paper) [![Nature Series](./files/images/journal/nature-favicon.png) Nature Series (10)](#category=nature-series) [ All](publications.llms.md) [Other](other-publications.llms.md)
+[ First Author (11)](#category=first-author) [\* Corresponding Author (30)](#category=corresponding-author) [![ESI Highly Cited Paper](./files/images/highly-cited-paper-badge.png) Highly Cited (6)](#category=highly-cited) [![ESI Hot Paper](./files/images/hot-paper-badge.png) Hot Paper (3)](#category=hot-paper) [![Nature Series](./files/images/journal/nature-favicon.png) Nature Series (11)](#category=nature-series) [ All](publications.llms.md) [Other](other-publications.llms.md)
 
 ## Selected Work
+
+How the oil crisis is reshaping the electric vehicle transition Liu, Hengrui, **Gang He**\*, John Paul Helveston, Elizabeth J. Wilson\* Dec 16, 2026
+
+Liu, Hengrui, **Gang He**\*, John Paul Helveston, Elizabeth J. Wilson\*. 2026. [How the oil crisis is reshaping the electric vehicle transition](https://drganghe.github.io/posts/2026-12-nature-hormuz-crisis-and-ev-transition/index.html). *Nature* 660: 988-991. doi: [10.1038/d41586-026-04032-9](https://doi.org/10.1038/d41586-026-04032-9).
+
+[ Preprint](https://drganghe.github.io/files/papers/2026-nature-ev-transition.pdf) [ SharedIt](https://rdcu.be/oUWUje2yVQPa) [ Supplemental](https://media.nature.com/original/magazine-assets/d41586-026-04032-9/54099430)
+
+------------------------------------------------------------------------
 
 Health and climate benefits of solar photovoltaics in Europe and the role of imports Luo, Kaifang, Yun Li, Guochao Chen, Minghao Qiu, Froylan E. Sifuentes, Hongliang Zhang\*, **Gang He**\* Oct 29, 2026
 
@@ -199,7 +207,7 @@ Load-aligned renewable siting reduces net-load stress and downstream flexibility
 
 Zhou, Zhou, Guotian Cai\*, Yushu Chen, Shuai Nie, Wenjie Du, **Gang He**\*. 2026. [Load-aligned renewable siting reduces net-load stress and downstream flexibility needs](https://www.sciencedirect.com/science/article/abs/pii/S0360544226032160). *Energy* 369: 143108. doi: [10.1016/j.energy.2026.143108](https://doi.org/10.1016/j.energy.2026.143108).
 
-[ SharedIt](https://authors.elsevier.com/c/1oCzL1H~c~XBeW) [ GitHub](https://github.com/zhouzhou112/REX-Grid)
+[ SharedIt](https://authors.elsevier.com/c/1oCzL1H~c~XBeW) [ GitHub](https://github.com/zhouzhou112/REX-Grid) [ Supplemental](https://ars.els-cdn.com/content/image/1-s2.0-S0360544226032160-mmc1.pdf)
 
 ------------------------------------------------------------------------
 
@@ -631,7 +639,7 @@ Load-aligned renewable siting reduces net-load stress and downstream flexibility
 
 Zhou, Zhou, Guotian Cai\*, Yushu Chen, Shuai Nie, Wenjie Du, **Gang He**\*. 2026. [Load-aligned renewable siting reduces net-load stress and downstream flexibility needs](https://www.sciencedirect.com/science/article/abs/pii/S0360544226032160). *Energy* 369: 143108. doi: [10.1016/j.energy.2026.143108](https://doi.org/10.1016/j.energy.2026.143108).
 
-[ SharedIt](https://authors.elsevier.com/c/1oCzL1H~c~XBeW) [ GitHub](https://github.com/zhouzhou112/REX-Grid)
+[ SharedIt](https://authors.elsevier.com/c/1oCzL1H~c~XBeW) [ GitHub](https://github.com/zhouzhou112/REX-Grid) [ Supplemental](https://ars.els-cdn.com/content/image/1-s2.0-S0360544226032160-mmc1.pdf)
 
 ------------------------------------------------------------------------
 

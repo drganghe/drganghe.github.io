@@ -141,6 +141,14 @@ Sep 23, 2026
 
 Latest Papers
 
+![](./posts/2026-12-nature-hormuz-crisis-and-ev-transition/fig-2.png)
+
+##### How the oil crisis is reshaping the electric vehicle transition
+
+*Nature*
+
+Dec 16, 2026
+
 ![](./posts/2026-10-nexus-climate-health-benefits-of-solar-pv-in-eu-role-of-imports/Figure1.png)
 
 ##### Health and climate benefits of solar photovoltaics in Europe and the role of imports
@@ -156,14 +164,6 @@ Oct 29, 2026
 *One Earth*
 
 Aug 21, 2026
-
-![](./posts/2026-04-commsee-aligning-offshore-wind-development-with-local-priorities/figure1a.png)
-
-##### Aligning offshore wind deployment with local priorities to accelerate power system decarbonization
-
-*Communications Earth & Environment*
-
-Apr 21, 2026
 
 [More papers](posts.llms.md#category=paper)
 

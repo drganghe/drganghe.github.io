@@ -2,6 +2,18 @@
 
 Posts on papers, events, news, and more
 
+[![](./posts/2026-12-nature-hormuz-crisis-and-ev-transition/fig-2.png)](posts/2026-12-nature-hormuz-crisis-and-ev-transition/index.llms.md)
+
+### [How the oil crisis is reshaping the electric vehicle transition](posts/2026-12-nature-hormuz-crisis-and-ev-transition/index.llms.md)
+
+[*Nature*](posts/2026-12-nature-hormuz-crisis-and-ev-transition/index.llms.md)
+
+Technology has made rapid electrification possible, but political and industrial choices being made now will determine its pace, cost, and benefits.
+
+Dec 16, 2026
+
+Hengrui Liu, Gang He, John Paul Helveston, Elizabeth J. Wilson
+
 [![](./posts/2026-10-nexus-climate-health-benefits-of-solar-pv-in-eu-role-of-imports/Figure1.png)](posts/2026-10-nexus-climate-health-benefits-of-solar-pv-in-eu-role-of-imports/index.llms.md)
 
 ### [Health and climate benefits of solar photovoltaics in Europe and the role of imports](posts/2026-10-nexus-climate-health-benefits-of-solar-pv-in-eu-role-of-imports/index.llms.md)
