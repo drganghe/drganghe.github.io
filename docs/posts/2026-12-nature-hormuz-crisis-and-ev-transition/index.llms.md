@@ -27,6 +27,10 @@ December 16, 2026
 > *Nature* (2026)\
 > DOI: [10.1038/d41586-026-04032-9](https://doi.org/10.1038/d41586-026-04032-9)
 
+[![](2026-Nature-EV-transition-Cover.webp)](https://www.nature.com/articles/d41586-026-04032-9)
+
+Cover page of the paper
+
 ## Summary
 
 When the Strait of Hormuz closed in late February, petrol, diesel, and gas prices skyrocketed. In the 1970s, governments responded to oil shocks by cutting demand (via fuel economy standards and speed limits) and stockpiling oil (via strategic petroleum reserves). This time, consumers have another option: they can buy EVs.

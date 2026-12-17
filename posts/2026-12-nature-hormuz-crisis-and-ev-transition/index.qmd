@@ -38,6 +38,9 @@ Hengrui Liu, **Gang He**\*, John Paul Helveston, and Elizabeth J. Wilson\*
 DOI: [10.1038/d41586-026-04032-9](https://doi.org/10.1038/d41586-026-04032-9)    
 :::
 
+[![Cover page of the paper](2026-Nature-EV-transition-Cover.webp){fig-align="center" width="80%"}](https://www.nature.com/articles/d41586-026-04032-9)
+
+
 ## Summary
 
 When the Strait of Hormuz closed in late February, petrol, diesel, and gas prices skyrocketed. In the 1970s, governments responded to oil shocks by cutting demand (via fuel economy standards and speed limits) and stockpiling oil (via strategic petroleum reserves). This time, consumers have another option: they can buy EVs.
