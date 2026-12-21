@@ -2,10 +2,10 @@
 
 # 何钢
 
-副教授  
-纽约市立大学  
-巴鲁克学院公共和国际事务学院  
-研究生院和大学中心  
+副教授\
+纽约市立大学\
+巴鲁克学院公共和国际事务学院\
+研究生院和大学中心\
 Email: gang.he@baruch.cuny.edu
 
 [ 深度能源与气候政策实验室](https://deeppolicylab.github.io/cn.html) [![](./files/images/cuny-logo.png) CUNY主页](https://www.baruch.cuny.edu/profiles/faculty/Gang-He) [ 领英](https://linkedin.com/in/hegang) [ 优兔](https://www.youtube.com/@DrGangHe) [ ORCID](https://orcid.org/0000-0002-8416-1965) [ Web of Science](https://www.webofscience.com/wos/author/record/N-4549-2013) [ Scopus](https://www.scopus.com/authid/detail.uri?authorId=55607981900) [ 语义学者](https://www.semanticscholar.org/author/Gang-He/49430802) [ 谷歌学术](https://scholar.google.com/citations?user=vf90AuEAAAAJ) [ 研究之门](https://www.researchgate.net/profile/Gang-He-19)
@@ -21,6 +21,14 @@ Email: gang.he@baruch.cuny.edu
 他曾被选为联合国气候变化框架公约第11届缔约国会议青年代表（2005年）、亚洲21世纪青年领导力（2007年）、阿斯彭环境论坛学者（2011年）、新经济思维研究所青年学者（2013年）、[ITIF能源创新政策与管理学者](https://itif.org/events/2019/05/19/2019-itif-energy-innovation-boot-camp-for-early-career-scholars/)（2019年），[美中关系全国委员会公共知识分子项目学者](https://www.ncuscr.org/twenty-leading-china-specialists-selected-for-ninth-round-of-public-intellectuals-program/) （2025年），并连续入选[斯坦福/爱思唯尔全球前2%科学家名单](posts/stanford-elsevier-top-2percent-scientists/index.llms.md)（2024～2026年）。
 
 他曾任职于石溪大学技术与社会系、劳伦斯伯克利国家实验室能源技术部，和斯坦福大学能源与可持续发展研究中心。他毕业于加州大学伯克利分校获得能源与资源博士学位，哥伦比亚大学气候与社会硕士学位及北京大学地理学学士和硕士学位。
+
+## 部分英文论文中文编译
+
+刘恒瑞、何钢、章乐汉、韦丽莎. 2026. [石油危机如何重塑全球电动汽车转型](cn/nature-comment-ev-transition-cn.llms.md).
+
+刘尚炜、何钢、邱明昊、丹尼尔·卡门. 2025. [中国制造扭转核电“成本诅咒”](cn/nature-comment-nuclear-costs-cn.llms.md).
+
+章乐汉、何钢、戴维森. 2022. [以中国为主的全球供应链给多国光伏安装节省了数百亿美元](cn/nature-cost-saving-global-solar-pv-supply-chains-cn.llms.md).
 
 ## 中文期刊论文
 

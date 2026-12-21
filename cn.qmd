@@ -84,6 +84,15 @@ about:
 
 :::
 
+## 部分英文论文中文编译
+
+刘恒瑞、何钢、章乐汉、韦丽莎. 2026. [石油危机如何重塑全球电动汽车转型](/cn/nature-comment-ev-transition-cn.qmd).
+
+刘尚炜、何钢、邱明昊、丹尼尔·卡门. 2025. [中国制造扭转核电“成本诅咒”](/cn/nature-comment-nuclear-costs-cn.qmd).
+
+章乐汉、何钢、戴维森. 2022. [以中国为主的全球供应链给多国光伏安装节省了数百亿美元](/cn/nature-cost-saving-global-solar-pv-supply-chains-cn.qmd).
+
+
 ## 中文期刊论文
 
 黎博, 陈民铀, 钟海旺, 马子明, 刘东冉, 何钢. [高比例可再生能源新型电力系统长期规划综述](http://doi.org/10.13334/j.0258-8013.pcsee.212716). 中国电机工程学报. 2023. 43(2): 144–170.
@@ -101,6 +110,7 @@ about:
 万军, 蔡运龙, 路云阁, 何钢. [喀斯特地区土壤侵蚀风险评价——以贵州省关岭布依族苗族自治县为例](https://www.researchgate.net/publication/265385045_Soil_Erosion_Risk_Assessment_in_Karst_Area_-_Case_Study_in_Guanling_County_of_Guizhou_Province). 水土保持研究. 2003(3):148–153.
 
 何钢, 蔡运龙, 万军. [生态重建模式的尺度视角——以我国西南喀斯特地区为例](https://www.researchgate.net/publication/265385047_Scale_Perspective_on_Ecological_Rehabilitation_Model_Case_Study_in_Karst_Area_of_Southwest_China). 水土保持研究. 2003(3):83–86.
+
 
 
 ## 英中译著译作
