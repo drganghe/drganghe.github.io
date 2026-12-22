@@ -15,6 +15,8 @@ Liu, Hengrui, **Gang He**\*, John Paul Helveston, Elizabeth J. Wilson\*. 2026. [
 
 [ Preprint](https://drganghe.github.io/files/papers/2026-nature-ev-transition.pdf) [ SharedIt](https://rdcu.be/oUWUje2yVQPa) [ Supplemental](https://media.nature.com/original/magazine-assets/d41586-026-04032-9/54099430)
 
+Coverage: Nature Portfolio [WeChat](https://mp.weixin.qq.com/s/lnTrpYWdoZG6tMteU-mz6Q) \| CUNY GC [News](https://www.gc.cuny.edu/news/gas-pump-price-shock-reveals-growing-us-electric-vehicle-problem-researchers-find) \| GWU [News](https://mediarelations.gwu.edu/global-oil-crisis-accelerates-electric-vehicle-transition-national-policies-determine-who-benefits) \| Aalto [News](https://www.aalto.fi/en/news/the-global-oil-crisis-is-supercharging-the-ev-transition-its-national-policy-thats-pumping-the) \| [Gizmodo](https://gizmodo.com/the-oil-crisis-is-accelerating-the-worlds-shift-to-evs-just-not-in-the-us-2000854250)
+
 ------------------------------------------------------------------------
 
 Health and climate benefits of solar photovoltaics in Europe and the role of imports Luo, Kaifang, Yun Li, Guochao Chen, Minghao Qiu, Froylan E. Sifuentes, Hongliang Zhang\*, **Gang He**\* Oct 29, 2026

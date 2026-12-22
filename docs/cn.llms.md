@@ -92,6 +92,8 @@ UNFCCC CoP 11 Youth Delegation, 著. 何钢, 译. [我们的气候, 我们的挑
 
 ## 中文媒体报道
 
+[外媒综述：中国电动汽车产业扩大领先优势](https://www.media.xinhuamm.net/statics/h5-news-media/index.html#/pages/newsWebView/newsWebView?date=2026-12-21%2010:30:11&id=bc2368a1fc2d4e859cde3cd66ade7177&contentType=1&isMedia=false&contentId=&siteId=2b0cbbb1d563414393513f147f7e9799). 参考消息. 2026年12月21日.
+
 [《自然》发表评论称：中国核能建设打破“成本攀升魔咒”](https://www.stdaily.com/web/gdxw/2025-07/31/content_378176.html). 科技日报. 2025年7月31日.
 
 “[光伏技术的发展及光伏成本的超预期下降，自然有中国的贡献，也是全球合作的成果](http://www.news.cn/world/20240118/00b34a08217e4dbc94dc0e42889a4b96/c.html)”. 新华网. 2024年1月18日
