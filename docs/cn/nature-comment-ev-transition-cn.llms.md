@@ -112,11 +112,11 @@ December 21, 2026
 
 **作者简介**：
 
-- 刘恒瑞，塔夫斯大学气候政策实验室副研究员。\
+- 刘恒瑞，塔夫茨大学气候政策实验室副研究员。\
 - 何钢，纽约市立大学巴鲁克学院副教授。\
-- 章乐汉（John Paul Helveston）, 美国乔治华盛顿大学副教授。\
+- 章乐汉（John Paul Helveston），美国乔治华盛顿大学副教授。\
 - 韦丽莎（Elizabeth J Wilson），芬兰阿尔托大学副教授。
 
 **引文信息**：
 
-Liu, Hengrui, Gang He, John Paul Helveston, and Elizabeth J. Wilson. 2026. “How the Oil Crisis Is Reshaping the Electric Vehicle Transition.” Nature 660: 988–91. <https://doi.org/10.1038/d41586-026-04032-9>.
+Liu, Hengrui, Gang He, John Paul Helveston, and Elizabeth J. Wilson. 2026. “How the Oil Crisis Is Reshaping the Electric Vehicle Transition.” *Nature* 660: 988–91. <https://doi.org/10.1038/d41586-026-04032-9>.

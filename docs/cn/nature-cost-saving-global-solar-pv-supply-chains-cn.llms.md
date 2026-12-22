@@ -109,8 +109,6 @@ October 29, 2022
 
 应用程序：<https://jhelvy.shinyapps.io/solar-learning-2021/>
 
-图表来源：[作者公开仓库](https://github.com/jhelvy/solar-learning-2021/tree/cb730d490eab03a22c709190c171ace0fc4da06d/figs)（图 1–4 分别对应论文图 2–4 和扩展数据图 1）。
-
 ## 参考文献
 
 1.  IEA. Net Zero by 2050. (2021).
