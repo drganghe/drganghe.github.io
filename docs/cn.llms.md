@@ -28,7 +28,7 @@ Email: gang.he@baruch.cuny.edu
 
 刘尚炜、何钢、邱明昊、丹尼尔·卡门. 2025. [中国制造扭转核电“成本诅咒”](cn/nature-comment-nuclear-costs-cn.llms.md).
 
-章乐汉、何钢、戴维森. 2022. [以中国为主的全球供应链给多国光伏安装节省了数百亿美元](cn/nature-cost-saving-global-solar-pv-supply-chains-cn.llms.md).
+章乐汉、何钢、戴维森. 2022. [全球供应链给多国光伏安装节省了数百亿美元](cn/nature-cost-saving-global-solar-pv-supply-chains-cn.llms.md).
 
 ## 中文期刊论文
 
