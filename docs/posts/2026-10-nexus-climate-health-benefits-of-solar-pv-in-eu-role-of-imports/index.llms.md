@@ -30,7 +30,7 @@ October 29, 2026
 >
 > Health and climate benefits of solar photovoltaics in Europe and the role of imports\
 > Kaifang Luo, Yun Li, Guochao Chen, Minghao Qiu, Froylan E. Sifuentes, Hongliang Zhang\*, **Gang He**\*\
-> *One Earth* (2026)\
+> *Nexus* (2026)\
 > DOI: [10.1016/j.ynexs.2026.100177](https://doi.org/10.1016/j.ynexs.2026.100177)
 
 ![](Figure1.png)
