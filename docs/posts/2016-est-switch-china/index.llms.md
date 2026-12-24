@@ -32,9 +32,9 @@ May 8, 2016
 
 > **NOTE:**
 >
-> SWITCH-China: A Systems Approach to Decarbonizing China’s Power System  
-> **Gang He**\*, Anne-Perrine Avrin, James H. Nelson, Josiah Johnston, Ana Mileva, Jianwei Tian, and Daniel M. Kammen\*  
-> *Environmental Science & Technology* (2016)  
+> SWITCH-China: A Systems Approach to Decarbonizing China’s Power System\
+> **Gang He**\*, Anne-Perrine Avrin, James H. Nelson, Josiah Johnston, Ana Mileva, Jianwei Tian, and Daniel M. Kammen\*\
+> *Environmental Science & Technology* (2016)\
 > DOI: [10.1021/acs.est.6b01345](https://doi.org/10.1021/acs.est.6b01345)
 
 ## Abstract

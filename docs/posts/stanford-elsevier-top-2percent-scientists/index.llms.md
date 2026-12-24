@@ -38,8 +38,8 @@ Career Long
 
 Baruch News, 2024, [Baruch College Faculty Included in World’s Top Scientist List](https://newscenter.baruch.cuny.edu/news/baruch-college-faculty-included-in-worlds-top-scientist-list/)
 
-> 🎉 Congratulations to [\#MarxeFaculty](https://twitter.com/hashtag/MarxeFaculty?src=hash&ref_src=twsrc%5Etfw) Deborah Balk [@CIDR_NYC](https://twitter.com/CIDR_NYC?ref_src=twsrc%5Etfw), [@j_jgreene](https://twitter.com/j_jgreene?ref_src=twsrc%5Etfw), and [@DrGangHe](https://twitter.com/DrGangHe?ref_src=twsrc%5Etfw), along with six other [\#BaruchFaculty](https://twitter.com/hashtag/BaruchFaculty?src=hash&ref_src=twsrc%5Etfw) members, for being named to [@Stanford](https://twitter.com/Stanford?ref_src=twsrc%5Etfw) University and Elsevier’s “World’s Top 2% Scientists” list for 2024! 🌍✨  
->   
+> 🎉 Congratulations to [\#MarxeFaculty](https://twitter.com/hashtag/MarxeFaculty?src=hash&ref_src=twsrc%5Etfw) Deborah Balk [@CIDR_NYC](https://twitter.com/CIDR_NYC?ref_src=twsrc%5Etfw), [@j_jgreene](https://twitter.com/j_jgreene?ref_src=twsrc%5Etfw), and [@DrGangHe](https://twitter.com/DrGangHe?ref_src=twsrc%5Etfw), along with six other [\#BaruchFaculty](https://twitter.com/hashtag/BaruchFaculty?src=hash&ref_src=twsrc%5Etfw) members, for being named to [@Stanford](https://twitter.com/Stanford?ref_src=twsrc%5Etfw) University and Elsevier’s “World’s Top 2% Scientists” list for 2024! 🌍✨\
+> \
 > 👉🔗 <https://t.co/fdUPQIZoRR> [pic.twitter.com/7UVra18g7S](https://t.co/7UVra18g7S)
 >
 > — Marxe School (@BaruchMarxe) [October 28, 2024](https://twitter.com/BaruchMarxe/status/1850920524072833515?ref_src=twsrc%5Etfw)

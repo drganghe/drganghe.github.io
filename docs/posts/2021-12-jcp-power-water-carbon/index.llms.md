@@ -24,9 +24,9 @@ December 20, 2021
 
 > **NOTE:**
 >
-> Long-term transition of China’s power sector under carbon neutrality target and water withdrawal constraint  
-> Chao Zhang, **Gang He**\*, Josiah Johnston, and Lijin Zhong  
-> *Journal of Cleaner Production* (2021)  
+> Long-term transition of China’s power sector under carbon neutrality target and water withdrawal constraint\
+> Chao Zhang, **Gang He**\*, Josiah Johnston, and Lijin Zhong\
+> *Journal of Cleaner Production* (2021)\
 > DOI: [10.1016/j.jclepro.2021.129765](https://doi.org/10.1016/j.jclepro.2021.129765)
 
 ## Abstract
@@ -47,12 +47,12 @@ Self-archiving [pdf](../../files/papers/2021-JCP-ChinaPowerCarbonWaterNexus.pdf)
 
 ## Twitter Thread
 
-> New paper on energy-water nexus: Long-term transition of China’s power sector under carbon neutrality target and water withdrawal constraint.  
->   
-> With lead author Chao Zhang and coauthors Josiah Johnston, and Lijin Zhong.  
->   
-> Paper link: <https://t.co/Ujwtk42Zmx>  
->   
+> New paper on energy-water nexus: Long-term transition of China’s power sector under carbon neutrality target and water withdrawal constraint.\
+> \
+> With lead author Chao Zhang and coauthors Josiah Johnston, and Lijin Zhong.\
+> \
+> Paper link: <https://t.co/Ujwtk42Zmx>\
+> \
 > DM for a pdf. [pic.twitter.com/6QYrLLnWtv](https://t.co/6QYrLLnWtv)
 >
 > — Gang He (@DrGangHe) [November 21, 2021](https://twitter.com/DrGangHe/status/1462407719231569920?ref_src=twsrc%5Etfw)

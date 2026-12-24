@@ -30,9 +30,9 @@ April 15, 2022
 
 > **NOTE:**
 >
-> Modeling Integrated Power and Transportation Systems: Impacts of Power-to-Gas on the Deep Decarbonization  
-> Bo Li, Minyou Chen\*, Ziming Ma, **Gang He**, Wei Dai, Dongran Liu, Chi Zhang, and Haiwang Zhong  
-> *IEEE Transactions on Industry Applications* (2022)  
+> Modeling Integrated Power and Transportation Systems: Impacts of Power-to-Gas on the Deep Decarbonization\
+> Bo Li, Minyou Chen\*, Ziming Ma, **Gang He**, Wei Dai, Dongran Liu, Chi Zhang, and Haiwang Zhong\
+> *IEEE Transactions on Industry Applications* (2022)\
 > DOI: [10.1109/TIA.2021.3116916](https://doi.org/10.1109/TIA.2021.3116916)
 
 ## Abstract

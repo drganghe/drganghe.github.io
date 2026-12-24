@@ -30,9 +30,9 @@ Energy self-sufficiency of coastal provinces under the Base, MOSW, and AOSW scen
 
 > **NOTE:**
 >
-> Aligning offshore wind deployment with local priorities to accelerate power system decarbonization  
-> Peng, Liqun, **Gang He**, Nikit Abhyankar, Haozhe Yang, Umed Paliwal, and Jiang Lin\*  
-> *Communications Earth & Environment* (2026)  
+> Aligning offshore wind deployment with local priorities to accelerate power system decarbonization\
+> Peng, Liqun, **Gang He**, Nikit Abhyankar, Haozhe Yang, Umed Paliwal, and Jiang Lin\*\
+> *Communications Earth & Environment* (2026)\
 > DOI: [10.1038/s43247-026-03533-9](https://doi.org/10.1038/s43247-026-03533-9)
 
 ## Abstract

@@ -1683,6 +1683,7 @@ https://learn.microsoft.com/en-us/clarity/setup-and-installation/clarity-setup
 <div>
 <p></p><figure class="figure"><p></p>
 <div>
+
 <pre class="mermaid mermaid-js">flowchart LR
   A[Conditional Invitation] --&gt; 
   B(Official Invitation Letter) --&gt;

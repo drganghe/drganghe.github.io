@@ -24,9 +24,9 @@ January 7, 2022
 
 > **NOTE:**
 >
-> Large balancing areas and dispersed renewable investment enhance grid flexibility in a renewable-dominant power system in China  
-> Jiang Lin\*, Nikit Abhyankar, **Gang He**, Xu Liu, and Shengfei Yin  
-> *iScience* (2022)  
+> Large balancing areas and dispersed renewable investment enhance grid flexibility in a renewable-dominant power system in China\
+> Jiang Lin\*, Nikit Abhyankar, **Gang He**, Xu Liu, and Shengfei Yin\
+> *iScience* (2022)\
 > DOI: [10.1016/j.isci.2022.103749](https://doi.org/10.1016/j.isci.2022.103749)
 
 ## Abstract

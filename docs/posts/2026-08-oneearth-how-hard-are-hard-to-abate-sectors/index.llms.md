@@ -18,9 +18,9 @@ August 21, 2026
 
 > **NOTE:**
 >
-> How Hard Are Hard-to-Abate Sectors? Rethinking Industrial Decarbonization Pathways  
-> **Gang He** and Jiang Lin  
-> *One Earth* (2026)  
+> How Hard Are Hard-to-Abate Sectors? Rethinking Industrial Decarbonization Pathways\
+> **Gang He** and Jiang Lin\
+> *One Earth* (2026)\
 > DOI: [10.1016/j.oneear.2026.101784](https://doi.org/10.1016/j.oneear.2026.101784)
 
 ## Summary

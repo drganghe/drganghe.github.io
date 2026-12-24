@@ -18,9 +18,9 @@ January 15, 2016
 
 > **NOTE:**
 >
-> Where, when and how much solar is available? A provincial-scale solar resource assessment for China  
-> **Gang He**\*, and Daniel M. Kammen\*  
-> *Renewable Energy* (2016)  
+> Where, when and how much solar is available? A provincial-scale solar resource assessment for China\
+> **Gang He**\*, and Daniel M. Kammen\*\
+> *Renewable Energy* (2016)\
 > DOI: [10.1016/j.renene.2015.06.027](https://doi.org/10.1016/j.renene.2015.06.027)
 
 ## Abstract

@@ -18,9 +18,9 @@ November 15, 2014
 
 > **NOTE:**
 >
-> Where, when and how much wind is available? A provincial-scale wind resource assessment for China  
-> **Gang He**\*, and Daniel M. Kammen  
-> *Energy Policy* (2014)  
+> Where, when and how much wind is available? A provincial-scale wind resource assessment for China\
+> **Gang He**\*, and Daniel M. Kammen\
+> *Energy Policy* (2014)\
 > DOI: [10.1016/j.enpol.2014.07.003](https://doi.org/10.1016/j.enpol.2014.07.003)
 
 ## Abstract

@@ -22,9 +22,9 @@ January 15, 2015
 
 > **NOTE:**
 >
-> ELITE cities: A low-carbon eco-city evaluation tool for China  
-> Nan Zhou\*, **Gang He**, Christopher Williams, and David Fridley  
-> *Ecological Indicators* (2015)  
+> ELITE cities: A low-carbon eco-city evaluation tool for China\
+> Nan Zhou\*, **Gang He**, Christopher Williams, and David Fridley\
+> *Ecological Indicators* (2015)\
 > DOI: [10.1016/j.ecolind.2014.09.018](https://doi.org/10.1016/j.ecolind.2014.09.018)
 
 ## Abstract

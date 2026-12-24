@@ -20,9 +20,9 @@ April 15, 2026
 
 ## Fourth Annual Conference on Climate Research, Teaching, and Collaboration
 
-Wednesday, April 15, 2026  
-9:30 am – 3:30 pm  
-Information and Technology Building  
+Wednesday, April 15, 2026\
+9:30 am – 3:30 pm\
+Information and Technology Building\
 Rackow Conference Center, Room 750
 
 **Multidisciplinary Climate Research and Teaching**

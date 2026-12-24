@@ -42,7 +42,7 @@ Once you receive the fellowship or scholarship certificate, forward it to your h
 
 The DS-2019 form involves several internal approval processes before the designated office can issue it. These include:
 
-- Approvals from the Department Chair, Dean, and Provost  
+- Approvals from the Department Chair, Dean, and Provost\
 - Export Control Clearance
 
 **Overview of the process for Baruch College export control clearance for J-1 Research Scholars**
@@ -109,17 +109,17 @@ The DS-2019 form involves several internal approval processes before the designa
 >
 > Financial ability to cover the living expenses for J-1 exchange visitors & J-2 dependents:
 >
-> - J-1 exchange visitor \$32,000/year; \$2,700/month (research scholar, professor, short-term scholar & student)  
-> - J-2 spouse \$7,200/year; \$600/month  
+> - J-1 exchange visitor \$32,000/year; \$2,700/month (research scholar, professor, short-term scholar & student)\
+> - J-2 spouse \$7,200/year; \$600/month\
 > - J-2 child (under 21) \$4,800/year per child; \$400/month per child
 >
 > If the scholarship amount is less than the listed requirement, you may need to provide a bank certificate of personal savings to cover the difference.
 >
 > Minimum insurance coverage must provide:
 >
-> 1.  Medical benefits of at least \$100,000 per accident or illness  
-> 2.  Repatriation of remains in the amount of \$25,000  
-> 3.  Expenses associated with the medical evacuation of exchange visitors to his or her home country in the amount of \$50,000  
+> 1.  Medical benefits of at least \$100,000 per accident or illness\
+> 2.  Repatriation of remains in the amount of \$25,000\
+> 3.  Expenses associated with the medical evacuation of exchange visitors to his or her home country in the amount of \$50,000\
 > 4.  Deductibles not to exceed \$500 per accident or illness
 
 ### Step 4: Visa Application

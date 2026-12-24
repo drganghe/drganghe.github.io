@@ -16,9 +16,9 @@ January 20, 2026
 
 > **NOTE:**
 >
-> Renewable integration and AI demand reshaped power grids in 2025  
-> **Gang He**  
-> *Nature Reviews Clean Technology* (2026)  
+> Renewable integration and AI demand reshaped power grids in 2025\
+> **Gang He**\
+> *Nature Reviews Clean Technology* (2026)\
 > DOI: [10.1038/s44359-025-00136-z](https://doi.org/10.1038/s44359-025-00136-z)
 
 ![](featured.jpg)
@@ -31,8 +31,8 @@ The importance of renewable integration into power grids came to the forefront i
 
 ## Key Advances
 
-- Global renewable electricity generation exceeded coal generation for the first time.  
-- Investment and research into long-duration energy storage became central to grid decarbonization.  
+- Global renewable electricity generation exceeded coal generation for the first time.\
+- Investment and research into long-duration energy storage became central to grid decarbonization.\
 - Surging AI demand accelerated interest in firm, low-carbon power sources.
 
 ## Main text

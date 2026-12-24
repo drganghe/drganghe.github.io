@@ -4,10 +4,10 @@
 
 Gang He
 
-Associate Professor  
-Marxe School of Public and International Affairs  
-Baruch College  
-City University of New York  
+Associate Professor\
+Marxe School of Public and International Affairs\
+Baruch College\
+City University of New York\
 Email: gang.he@baruch.cuny.edu
 
 [Headshots](profile-photos.llms.md)

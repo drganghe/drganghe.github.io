@@ -58,8 +58,8 @@ May 15, 2020
 
 Central to my research ethos is the belief in the power of collaboration to enable transformative change. As the world’s top carbon emitters, China and the U.S. stand at the forefront of the climate challenge. Leveraging my engagement with the Asia Society, I’ve contributed to fostering dialogue to promote cooperation between these two nations, evidenced in a series of reports:
 
-- “[Common Challenge, Collaborative Response: A Roadmap for U.S.-China Cooperation on Energy and Climate Change](https://asiasociety.org/center-us-china-relations/common-challenge-collaborative-response-roadmap-us-china-cooperation-energy-and-climate-change)” ([Asia Society and C2ES 2009](#ref-asia_society_common_2009))  
-- “[A Roadmap for U.S.-China Collaboration on Carbon Capture and Sequestration](https://asiasociety.org/center-us-china-relations/roadmap-us-china-collaboration-carbon-capture-and-sequestration)” ([Asia Society 2009](#ref-asia_society_roadmap_2009))  
+- “[Common Challenge, Collaborative Response: A Roadmap for U.S.-China Cooperation on Energy and Climate Change](https://asiasociety.org/center-us-china-relations/common-challenge-collaborative-response-roadmap-us-china-cooperation-energy-and-climate-change)” ([Asia Society and C2ES 2009](#ref-asia_society_common_2009))\
+- “[A Roadmap for U.S.-China Collaboration on Carbon Capture and Sequestration](https://asiasociety.org/center-us-china-relations/roadmap-us-china-collaboration-carbon-capture-and-sequestration)” ([Asia Society 2009](#ref-asia_society_roadmap_2009))\
 - “[A Vital Partnership: California and China Collaborating on Clean Energy and Combating Climate Change](https://asiasociety.org/center-us-china-relations/vital-partnership-california-and-china-collaborating-clean-energy-and-comb)” ([Asia Society 2014](#ref-asia_society_vital_2014))
 
 I served as a student volunteer for the first report, then as a consulting expert for the second report, and as a contributing author for the third report. Those reports mark the enormous efforts to bring the two nations to work together, while also reflecting the growth of my career.

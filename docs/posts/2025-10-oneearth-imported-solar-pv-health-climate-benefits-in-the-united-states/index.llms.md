@@ -22,9 +22,9 @@ October 8, 2025
 
 > **NOTE:**
 >
-> Imported solar photovoltaics contributed to health and climate benefits in the United States  
-> Minghao Qiu, **Gang He**\*, Peter Marcotullio  
-> *One Earth* (2025)  
+> Imported solar photovoltaics contributed to health and climate benefits in the United States\
+> Minghao Qiu, **Gang He**\*, Peter Marcotullio\
+> *One Earth* (2025)\
 > DOI: [10.1016/j.oneear.2025.101467](https://doi.org/10.1016/j.oneear.2025.101467)
 
 ![](featured.png)

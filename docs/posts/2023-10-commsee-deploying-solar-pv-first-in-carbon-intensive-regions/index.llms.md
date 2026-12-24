@@ -38,9 +38,9 @@ Future GHG mitigation and emissions of PV industry by scenario from 2020 to 2060
 
 > **NOTE:**
 >
-> Deploying solar photovoltaic energy first in carbon-intensive regions brings gigatons more carbon mitigations to 2060  
-> Shi Chen, Xi Lu\*, Chris P. Nielsen, Michael B. McElroy\*, Gang He, Shaohui Zhang, Kebin He, Xiu Yang, Fang Zhang & Jimin Hao  
-> *Communications Earth & Environment* (2023)  
+> Deploying solar photovoltaic energy first in carbon-intensive regions brings gigatons more carbon mitigations to 2060\
+> Shi Chen, Xi Lu\*, Chris P. Nielsen, Michael B. McElroy\*, Gang He, Shaohui Zhang, Kebin He, Xiu Yang, Fang Zhang & Jimin Hao\
+> *Communications Earth & Environment* (2023)\
 > DOI: [10.1038/s43247-023-01006-x](https://doi.org/10.1038/s43247-023-01006-x)
 
 ## Abstract

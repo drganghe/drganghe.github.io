@@ -42,9 +42,9 @@ Spatial pattern of global dry cooling generation units associated energy-water-c
 
 > **NOTE:**
 >
-> Global assessment of the carbon–water tradeoff of dry cooling for thermal power generation  
-> Yue Qin\*, Yaoping Wang, Shiyu Li, Hang Deng, Niko Wanders, Joyce Bosmans, Liangdian Huang, Chaopeng Hong\*, Edward Byers, Daniel Gingerich, Jeff M. Bielicki, **Gang He**  
-> *Nature Water* (2023)  
+> Global assessment of the carbon–water tradeoff of dry cooling for thermal power generation\
+> Yue Qin\*, Yaoping Wang, Shiyu Li, Hang Deng, Niko Wanders, Joyce Bosmans, Liangdian Huang, Chaopeng Hong\*, Edward Byers, Daniel Gingerich, Jeff M. Bielicki, **Gang He**\
+> *Nature Water* (2023)\
 > DOI: [10.1038/s44221-023-00120-6](https://doi.org/10.1038/s44221-023-00120-6)
 
 ## Abstract
@@ -63,8 +63,8 @@ Stony Brook University [news](https://news.stonybrook.edu/newsroom/taking-a-glob
 
 ## Twitter Thread
 
-> ICYMI. New paper in [@NatureWaterJnl](https://twitter.com/NatureWaterJnl?ref_src=twsrc%5Etfw) led by [\#YueQin](https://twitter.com/hashtag/YueQin?src=hash&ref_src=twsrc%5Etfw) builds a global unit-level framework to investigate the CO2 and energy penalty due to dry cooling and reveal the critical link between water scarcity, climate change, and energy security  
->   
+> ICYMI. New paper in [@NatureWaterJnl](https://twitter.com/NatureWaterJnl?ref_src=twsrc%5Etfw) led by [\#YueQin](https://twitter.com/hashtag/YueQin?src=hash&ref_src=twsrc%5Etfw) builds a global unit-level framework to investigate the CO2 and energy penalty due to dry cooling and reveal the critical link between water scarcity, climate change, and energy security\
+> \
 > Full-text: <https://t.co/9axk9YdK9d> [pic.twitter.com/2HVSdZDbww](https://t.co/2HVSdZDbww)
 >
 > — Gang He (@DrGangHe) [August 22, 2023](https://twitter.com/DrGangHe/status/1693955754322002081?ref_src=twsrc%5Etfw)

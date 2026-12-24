@@ -20,9 +20,9 @@ July 15, 2017
 
 > **NOTE:**
 >
-> Experiences and lessons from China’s success in providing electricity for all  
-> **Gang He**\*, and David Victor  
-> *Resources, Conservation and Recycling* (2017)  
+> Experiences and lessons from China’s success in providing electricity for all\
+> **Gang He**\*, and David Victor\
+> *Resources, Conservation and Recycling* (2017)\
 > DOI: [10.1016/j.resconrec.2017.03.011](https://doi.org/10.1016/j.resconrec.2017.03.011)
 
 ## Abstract

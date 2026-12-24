@@ -36,9 +36,9 @@ Climate change impacts on supply, demand, and supply-demand match
 
 > **NOTE:**
 >
-> Climate change impacts on planned supply–demand match in global wind and solar energy systems  
-> Laibao Liu\*, **Gang He**, Mengxi Wu\*, Gang Liu, Haoran Zhang, Ying Chen, Jiashu Shen, Shuangcheng Li  
-> *Nature Energy* (2023)  
+> Climate change impacts on planned supply–demand match in global wind and solar energy systems\
+> Laibao Liu\*, **Gang He**, Mengxi Wu\*, Gang Liu, Haoran Zhang, Ying Chen, Jiashu Shen, Shuangcheng Li\
+> *Nature Energy* (2023)\
 > DOI: [10.1038/s41560-023-01304-w](https://doi.org/10.1038/s41560-023-01304-w)
 
 ## Abstract
@@ -61,11 +61,11 @@ Source: [PlumX](https://plu.mx/plum/a/policy_citation?doi=10.1038/s41560-023-013
 
 ## Twitter Thread
 
-> Climate change impacts energy supply, it impacts demand too, what about supply and demand balance?  
->   
-> Our new [@NatureEnergyJnl](https://twitter.com/NatureEnergyJnl?ref_src=twsrc%5Etfw) paper mapped out how climate change impacts wind solar supply demand match globally.  
->   
-> Paper: <https://t.co/TgyvQW2GOc>  
+> Climate change impacts energy supply, it impacts demand too, what about supply and demand balance?\
+> \
+> Our new [@NatureEnergyJnl](https://twitter.com/NatureEnergyJnl?ref_src=twsrc%5Etfw) paper mapped out how climate change impacts wind solar supply demand match globally.\
+> \
+> Paper: <https://t.co/TgyvQW2GOc>\
 > Code: <https://t.co/EsM3wauMKZ> [pic.twitter.com/RTT40YoZNJ](https://t.co/RTT40YoZNJ)
 >
 > — Gang He (@DrGangHe) [July 24, 2023](https://twitter.com/DrGangHe/status/1683500554809475072?ref_src=twsrc%5Etfw)

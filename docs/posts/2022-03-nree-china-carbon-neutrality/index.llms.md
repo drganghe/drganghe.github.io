@@ -30,9 +30,9 @@ March 1, 2022
 
 > **NOTE:**
 >
-> Challenges and opportunities for carbon neutrality in China  
-> Zhu Liu\*, Zhu Deng, **Gang He**, Hailin Wang, Xian Zhang, Jiang Lin, Ye Qi, and Xi Liang  
-> *Nature Reviews Earth & Environment* (2022)  
+> Challenges and opportunities for carbon neutrality in China\
+> Zhu Liu\*, Zhu Deng, **Gang He**, Hailin Wang, Xian Zhang, Jiang Lin, Ye Qi, and Xi Liang\
+> *Nature Reviews Earth & Environment* (2022)\
 > DOI: [10.1038/s43017-021-00244-x](https://doi.org/10.1038/s43017-021-00244-x)
 
 ## Abstract

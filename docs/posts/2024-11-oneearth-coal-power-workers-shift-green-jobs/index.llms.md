@@ -32,9 +32,9 @@ November 5, 2024
 
 > **NOTE:**
 >
-> Fewer than 15% of coal power plant workers in China can easily shift to green jobs by 2060  
-> Huihuang Wu, Junfeng Liu, Xiurong Hu, **Gang He**, Yuhan Zhou, Xian Wang, Ying Liu, Jianmin Ma, Shu Tao  
-> *One Earth* (2024)  
+> Fewer than 15% of coal power plant workers in China can easily shift to green jobs by 2060\
+> Huihuang Wu, Junfeng Liu, Xiurong Hu, **Gang He**, Yuhan Zhou, Xian Wang, Ying Liu, Jianmin Ma, Shu Tao\
+> *One Earth* (2024)\
 > DOI: [10.1016/j.oneear.2024.10.006](https://doi.org/10.1016/j.oneear.2024.10.006)
 
 ## Abstract

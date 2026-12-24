@@ -52,7 +52,7 @@ I also want to thank the nominating committee. Thank you to the IAMC community, 
 
 ## Twitter Announcement
 
-> Two ex-aequo online poster presenters:  
+> Two ex-aequo online poster presenters:\
 > 🏆[@DrGangHe](https://twitter.com/DrGangHe?ref_src=twsrc%5Etfw), "Quantifying the cost savings of global solar photovoltaic supply chains" [pic.twitter.com/OmPwEMeVEX](https://t.co/OmPwEMeVEX)
 >
 > — IAMConsortium (@IAMConsortium) [December 2, 2022](https://twitter.com/IAMConsortium/status/1598658519573544960?ref_src=twsrc%5Etfw)

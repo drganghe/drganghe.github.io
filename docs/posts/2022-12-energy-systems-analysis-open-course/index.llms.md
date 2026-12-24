@@ -18,28 +18,28 @@ December 15, 2022
 
 ## Fundamental and Emerging Energy Topics
 
-- Lecture 1: [Introduction](https://drganghe.github.io/est603-energy-systems-analysis-2022-fall/lectures/lecture1/index.html)  
-- Lecture 2: [Make sense of energy numbers](https://drganghe.github.io/est603-energy-systems-analysis-2022-fall/lectures/lecture2/index.html)  
+- Lecture 1: [Introduction](https://drganghe.github.io/est603-energy-systems-analysis-2022-fall/lectures/lecture1/index.html)\
+- Lecture 2: [Make sense of energy numbers](https://drganghe.github.io/est603-energy-systems-analysis-2022-fall/lectures/lecture2/index.html)\
 - Lecture 3: [Energy systems overview](https://drganghe.github.io/est603-energy-systems-analysis-2022-fall/lectures/lecture3/index.html)
 - Lecture 4: [Economics for energy systems analysis](https://drganghe.github.io/est603-energy-systems-analysis-2022-fall/lectures/lecture4/index.html)
-- Lecture 5: [Energy sources](https://drganghe.github.io/est603-energy-systems-analysis-2022-fall/lectures/lecture5/index.html)  
-- Lecture 6: [Energy demand](https://drganghe.github.io/est603-energy-systems-analysis-2022-fall/lectures/lecture6/index.html)  
-- Lecture 7: [Energy, environment, and health](https://drganghe.github.io/est603-energy-systems-analysis-2022-fall/lectures/lecture7/index.html)  
+- Lecture 5: [Energy sources](https://drganghe.github.io/est603-energy-systems-analysis-2022-fall/lectures/lecture5/index.html)\
+- Lecture 6: [Energy demand](https://drganghe.github.io/est603-energy-systems-analysis-2022-fall/lectures/lecture6/index.html)\
+- Lecture 7: [Energy, environment, and health](https://drganghe.github.io/est603-energy-systems-analysis-2022-fall/lectures/lecture7/index.html)\
 - Lecture 8: [Energy and climate change](https://drganghe.github.io/est603-energy-systems-analysis-2022-fall/lectures/lecture8/index.html)
-- Lecture 9: [Power sector analysis](https://drganghe.github.io/est603-energy-systems-analysis-2022-fall/lectures/lecture9/index.html)  
+- Lecture 9: [Power sector analysis](https://drganghe.github.io/est603-energy-systems-analysis-2022-fall/lectures/lecture9/index.html)\
 - Lecture 10: [Energy transition](https://drganghe.github.io/est603-energy-systems-analysis-2022-fall/lectures/lecture10/index.html)
 - Lecture 11: [Energy efficiency, behavior, and sustainable consumption](https://drganghe.github.io/est603-energy-systems-analysis-2022-fall/lectures/lecture11/index.html)
-- Lecture 12: [Energy poverty, access, and justice](https://drganghe.github.io/est603-energy-systems-analysis-2022-fall/lectures/lecture12/index.html)  
-- Lecture 13: [Big data and AI for clean energy](https://drganghe.github.io/est603-energy-systems-analysis-2022-fall/lectures/lecture13/index.html)  
-- Lecture 14: [Limitations of models](https://drganghe.github.io/est603-energy-systems-analysis-2022-fall/lectures/lecture14/index.html)  
+- Lecture 12: [Energy poverty, access, and justice](https://drganghe.github.io/est603-energy-systems-analysis-2022-fall/lectures/lecture12/index.html)\
+- Lecture 13: [Big data and AI for clean energy](https://drganghe.github.io/est603-energy-systems-analysis-2022-fall/lectures/lecture13/index.html)\
+- Lecture 14: [Limitations of models](https://drganghe.github.io/est603-energy-systems-analysis-2022-fall/lectures/lecture14/index.html)\
 - Lecture 15: [Review and summary](https://drganghe.github.io/est603-energy-systems-analysis-2022-fall/lectures/lecture15/index.html)
 
 ## Real-world Energy Assignments
 
-- HW0: [IRA emission reduction assessment](https://drganghe.github.io/est603-energy-systems-analysis-2022-fall/assignments/hw0.html)  
-- HW1: [Air quality in China and India](https://drganghe.github.io/est603-energy-systems-analysis-2022-fall/assignments/hw1.html)  
-- HW2: [Energy project economics](https://drganghe.github.io/est603-energy-systems-analysis-2022-fall/assignments/hw2.html)  
-- HW3: [Energy technology and impacts](https://drganghe.github.io/est603-energy-systems-analysis-2022-fall/assignments/hw3.html)  
+- HW0: [IRA emission reduction assessment](https://drganghe.github.io/est603-energy-systems-analysis-2022-fall/assignments/hw0.html)\
+- HW1: [Air quality in China and India](https://drganghe.github.io/est603-energy-systems-analysis-2022-fall/assignments/hw1.html)\
+- HW2: [Energy project economics](https://drganghe.github.io/est603-energy-systems-analysis-2022-fall/assignments/hw2.html)\
+- HW3: [Energy technology and impacts](https://drganghe.github.io/est603-energy-systems-analysis-2022-fall/assignments/hw3.html)\
 - HW4: [Load forecast, energy justice](https://drganghe.github.io/est603-energy-systems-analysis-2022-fall/assignments/hw4.html)
 
 ## Social Media Posts
@@ -48,9 +48,7 @@ December 15, 2022
 
 [Gang He](https://www.linkedin.com/in/hegang?trk=public_post_embed_feed-actor-name)
 
-Energy and Climate Scholar, Researcher, and Teacher; Associate Professor, CUNY Baruch College; Director, DEEP Energy and Climate Policy Lab
-
-3y Edited
+4y Edited
 
 [LinkedIn](https://www.linkedin.com/feed/?trk=public_post_embed_linkedin-logo-image)
 
@@ -58,7 +56,7 @@ I finally completed a semester's effort to open my "Energy Systems Analysis" cla
 
 - 
 
-246 [32 Comments](https://www.linkedin.com/feed/update/urn:li:activity:7008437034042155008?trk=public_post_embed_social-actions-comments)
+245 [32 Comments](https://www.linkedin.com/feed/update/urn:li:activity:7008437034042155008?trk=public_post_embed_social-actions-comments)
 
 [ Like ](https://www.linkedin.com/signup/cold-join?session_redirect=https%3A%2F%2Fwww%2Elinkedin%2Ecom%2Ffeed%2Fupdate%2Furn%3Ali%3Aactivity%3A7008437034042155008&trk=public_post_embed_like-cta) [ Comment ](https://www.linkedin.com/signup/cold-join?session_redirect=https%3A%2F%2Fwww%2Elinkedin%2Ecom%2Ffeed%2Fupdate%2Furn%3Ali%3Aactivity%3A7008437034042155008&trk=public_post_embed_comment-cta)
 
@@ -72,12 +70,12 @@ Share
 
 ### Twitter
 
-> A semester's effort to open my "Energy Systems Analysis" class.  
->   
-> 15 Lectures, covering overview, economics, technologies, climate, power, transition, efficiency, access, justice, AI and big data, limitations ...  
->   
-> 5 Real-world assignments.  
->   
+> A semester's effort to open my "Energy Systems Analysis" class.\
+> \
+> 15 Lectures, covering overview, economics, technologies, climate, power, transition, efficiency, access, justice, AI and big data, limitations ...\
+> \
+> 5 Real-world assignments.\
+> \
 > And more:<https://t.co/hK3uM7tik5> <https://t.co/enxLzoS3HE> [pic.twitter.com/1r88HtOBRW](https://t.co/1r88HtOBRW)
 >
 > — Gang He (@DrGangHe) [December 13, 2022](https://twitter.com/DrGangHe/status/1602652144561274881?ref_src=twsrc%5Etfw)

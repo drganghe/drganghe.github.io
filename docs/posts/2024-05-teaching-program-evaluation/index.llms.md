@@ -31,15 +31,15 @@ I had the pleasure of teaching the EMPA class Program Evaluation with Professor 
 - [Evaluation Designs](https://drganghe.github.io/program-evaluation/2024/lecture5.html)
 - [Data Collection](https://drganghe.github.io/program-evaluation/2024/lecture6.html)
 - [Data Analysis](https://drganghe.github.io/program-evaluation/2024/lecture7.html)
-- [Economic Evaluation and Performance Measurement](https://drganghe.github.io/program-evaluation/2024/lecture8.html)  
+- [Economic Evaluation and Performance Measurement](https://drganghe.github.io/program-evaluation/2024/lecture8.html)\
 - [Ethics, Principles, and Standards](https://drganghe.github.io/program-evaluation/2024/lecture9.html)
 
 ## Stories
 
 - [John Snow](https://drganghe.github.io/program-evaluation/2024/john-snow-and-evidence-based-analysis.html)
-- [High Line Park](https://drganghe.github.io/program-evaluation/2024/high-line-park.html)  
-- [Bombing, Heating, and Causal Models](https://drganghe.github.io/program-evaluation/2024/bombing-heating-and-causal-models.html)  
-- [John Muir and National Park System](https://drganghe.github.io/program-evaluation/2024/john-muir-and-national-park.html)  
+- [High Line Park](https://drganghe.github.io/program-evaluation/2024/high-line-park.html)\
+- [Bombing, Heating, and Causal Models](https://drganghe.github.io/program-evaluation/2024/bombing-heating-and-causal-models.html)\
+- [John Muir and National Park System](https://drganghe.github.io/program-evaluation/2024/john-muir-and-national-park.html)\
 - [Esther Duflo and RCTs](https://drganghe.github.io/program-evaluation/2024/esther-duflo-and-rcts.html)
 - [Fei-Fei Li and ImageNet](https://drganghe.github.io/program-evaluation/2024/feifei-li-imagenet-and-ai-revolution.html)
 - [Hans Rosling and Storytelling](https://drganghe.github.io/program-evaluation/2024/hans-rosling-data-visualization-and-storytelling.html)

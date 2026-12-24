@@ -28,9 +28,9 @@ May 15, 2020
 
 > **NOTE:**
 >
-> Rapid Cost Decrease of Renewables and Storage Accelerates the Decarbonization of China’s Power System  
-> **Gang He**\*, Jiang Lin\*, Froylan Sifuentes, Xu Liu, Nikit Abhyankar, and Amol Phadke\*  
-> *Nature Communications* (2020)  
+> Rapid Cost Decrease of Renewables and Storage Accelerates the Decarbonization of China’s Power System\
+> **Gang He**\*, Jiang Lin\*, Froylan Sifuentes, Xu Liu, Nikit Abhyankar, and Amol Phadke\*\
+> *Nature Communications* (2020)\
 > DOI: [10.1038/s41467-020-16184-x](https://doi.org/10.1038/s41467-020-16184-x)
 
 ## Abstract
@@ -63,12 +63,12 @@ Source: [PlumX](https://plu.mx/plum/a/policy_citation?doi=10.1038/s41467-020-161
 
 ## Twitter Thread
 
-> I’d like to share my new paper [@CEASSBU](https://twitter.com/CEASSBU?ref_src=twsrc%5Etfw) [@stonybrooku](https://twitter.com/stonybrooku?ref_src=twsrc%5Etfw) with colleagues [@BerkeleyLab](https://twitter.com/BerkeleyLab?ref_src=twsrc%5Etfw) in [@NatureComms](https://twitter.com/NatureComms?ref_src=twsrc%5Etfw) .  
->   
-> Title: “Rapid cost decrease of renewables and storage accelerates the decarbonization of China’s power system”.  
->   
-> Paper: <https://t.co/ztHzSw572S>  
->   
+> I’d like to share my new paper [@CEASSBU](https://twitter.com/CEASSBU?ref_src=twsrc%5Etfw) [@stonybrooku](https://twitter.com/stonybrooku?ref_src=twsrc%5Etfw) with colleagues [@BerkeleyLab](https://twitter.com/BerkeleyLab?ref_src=twsrc%5Etfw) in [@NatureComms](https://twitter.com/NatureComms?ref_src=twsrc%5Etfw) .\
+> \
+> Title: “Rapid cost decrease of renewables and storage accelerates the decarbonization of China’s power system”.\
+> \
+> Paper: <https://t.co/ztHzSw572S>\
+> \
 > PDF: <https://t.co/MwTB27EicM> [pic.twitter.com/DFihF3BmD5](https://t.co/DFihF3BmD5)
 >
 > — Gang He (@DrGangHe) [May 28, 2020](https://twitter.com/DrGangHe/status/1266101281472622603?ref_src=twsrc%5Etfw)

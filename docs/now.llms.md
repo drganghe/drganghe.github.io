@@ -15,7 +15,7 @@ A few things keep me busy these days:
 
 > **TIP:**
 >
-> How can we achieve carbon neutrality by mid-century to address climate change?  
+> How can we achieve carbon neutrality by mid-century to address climate change?\
 > How to make the clean energy transition more:
 >
 > - Sustainable (energy and environment)
@@ -23,9 +23,9 @@ A few things keep me busy these days:
 > - Equitable (energy and justice)
 
 - Working with Kaifang Luo, Michael Davidson, Ahmad Lashkaripour, Ilaria Mazzocco, Minghao Qiu and collaborators and partners on the project [Made in America: Drivers and Impacts of Domestic Clean Energy Manufacturing in the United States](https://madeinamerica.netlify.app/) supported by the Alfred P. Sloan Foundation.
-- Working with California China Climate Institute to study clean energy supply chains and power system resource adequacy  
-- Working with Baruch colleagues on exploring energy burden among older adults and people with disabilities in New York City public housing communities  
-- Working on the climate, air pollution, and human health effects of imported solar PV supported by the ClimateWorks Foundation  
+- Working with California China Climate Institute to study clean energy supply chains and power system resource adequacy\
+- Working with Baruch colleagues on exploring energy burden among older adults and people with disabilities in New York City public housing communities\
+- Working on the climate, air pollution, and human health effects of imported solar PV supported by the ClimateWorks Foundation\
 - Collaborating with LBL on power system decarbonization
 
 ### I welcome collaborations on
@@ -34,7 +34,7 @@ A few things keep me busy these days:
 - Power system decarbonization modeling
 - Climate impact on energy systems
 - Just energy transition
-- Energy-water-carbon nexus  
+- Energy-water-carbon nexus\
 - Other interdisciplinary aspects of carbon neutrality
 
 [![](./files/images/two-choices-of-the-future.webp)](https://irene-he.vercel.app/)

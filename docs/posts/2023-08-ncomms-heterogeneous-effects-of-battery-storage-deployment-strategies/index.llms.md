@@ -26,9 +26,9 @@ Three battery storage deployment strategies
 
 > **NOTE:**
 >
-> Heterogeneous effects of battery storage deployment strategies on decarbonization of provincial power systems in China  
-> Liqun Peng, Denise L. Mauzerall\*, Yaofeng D. Zhong, **Gang He**\*  
-> *Nature Communications* (2023)  
+> Heterogeneous effects of battery storage deployment strategies on decarbonization of provincial power systems in China\
+> Liqun Peng, Denise L. Mauzerall\*, Yaofeng D. Zhong, **Gang He**\*\
+> *Nature Communications* (2023)\
 > DOI: [10.1038/s41467-023-40337-3](https://doi.org/10.1038/s41467-023-40337-3)
 
 ## Abstract

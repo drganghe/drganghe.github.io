@@ -18,9 +18,9 @@ December 15, 2013
 
 > **NOTE:**
 >
-> Addressing carbon Offsetters’ Paradox: Lessons from Chinese wind CDM  
-> **Gang He**\*, and Richard Morse  
-> *Energy Policy* (2013)  
+> Addressing carbon Offsetters’ Paradox: Lessons from Chinese wind CDM\
+> **Gang He**\*, and Richard Morse\
+> *Energy Policy* (2013)\
 > DOI: [10.1016/j.enpol.2013.09.021](https://doi.org/10.1016/j.enpol.2013.09.021)
 
 ## Abstract

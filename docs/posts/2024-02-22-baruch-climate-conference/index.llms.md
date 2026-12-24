@@ -20,8 +20,8 @@ February 22, 2024
 
 ## Second Annual Conference on Climate Research, Teaching, and Collaboration
 
-Thursday, Feb. 22 and Friday, Feb. 23  
-Information and Technology Building  
+Thursday, Feb. 22 and Friday, Feb. 23\
+Information and Technology Building\
 151 East 25th Street
 
 Day One (Feb. 22): Multidisciplinary Climate Research and Teaching

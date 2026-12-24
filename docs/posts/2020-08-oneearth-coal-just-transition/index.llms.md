@@ -32,9 +32,9 @@ August 21, 2020
 
 > **NOTE:**
 >
-> Enabling a Rapid and Just Transition away from Coal in China  
-> **Gang He**\*, Jiang Lin, Ying Zhang, Wenhua Zhang, Guilherme Larangeira, Chao Zhang, Wei Peng, Manzhi Liu, and Fuqiang Yang  
-> *One Earth* (2020)  
+> Enabling a Rapid and Just Transition away from Coal in China\
+> **Gang He**\*, Jiang Lin, Ying Zhang, Wenhua Zhang, Guilherme Larangeira, Chao Zhang, Wei Peng, Manzhi Liu, and Fuqiang Yang\
+> *One Earth* (2020)\
 > DOI: [10.1016/j.oneear.2020.07.012](https://doi.org/10.1016/j.oneear.2020.07.012)
 
 ## Abstract
@@ -69,12 +69,12 @@ Source: [Altmetric](https://www.altmetric.com/details/88657212/policy-documents)
 
 ## Twitter Thread
 
-> New Perspective [@stonybrooku](https://twitter.com/stonybrooku?ref_src=twsrc%5Etfw) with Dr. Lin [@BerkeleyLab](https://twitter.com/BerkeleyLab?ref_src=twsrc%5Etfw), [@WeiPeng_Pton](https://twitter.com/WeiPeng_Pton?ref_src=twsrc%5Etfw), Dr. Yang [@NRDC](https://twitter.com/NRDC?ref_src=twsrc%5Etfw) and others in [@OneEarth_CP](https://twitter.com/OneEarth_CP?ref_src=twsrc%5Etfw) :  
->   
-> Title: Enabling a rapid and just transition away from coal in China  
->   
-> Paper: <https://t.co/m1V93ybazP>  
-> PDF: <https://t.co/OZajVVgrx7>  
+> New Perspective [@stonybrooku](https://twitter.com/stonybrooku?ref_src=twsrc%5Etfw) with Dr. Lin [@BerkeleyLab](https://twitter.com/BerkeleyLab?ref_src=twsrc%5Etfw), [@WeiPeng_Pton](https://twitter.com/WeiPeng_Pton?ref_src=twsrc%5Etfw), Dr. Yang [@NRDC](https://twitter.com/NRDC?ref_src=twsrc%5Etfw) and others in [@OneEarth_CP](https://twitter.com/OneEarth_CP?ref_src=twsrc%5Etfw) :\
+> \
+> Title: Enabling a rapid and just transition away from coal in China\
+> \
+> Paper: <https://t.co/m1V93ybazP>\
+> PDF: <https://t.co/OZajVVgrx7>\
 > Release: <https://t.co/JNgI9xJvoW> [pic.twitter.com/UYrAIicsL6](https://t.co/UYrAIicsL6)
 >
 > — Gang He (@DrGangHe) [August 21, 2020](https://twitter.com/DrGangHe/status/1296912353917886464?ref_src=twsrc%5Etfw)

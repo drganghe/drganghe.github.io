@@ -150,13 +150,13 @@ After copying `pub-listing.ejs` and `pub-listing.css`, adjust CSS for your brand
 
 ## Troubleshooting
 
-**New papers missing after build**  
+**New papers missing after build**\
 Confirm Excel is saved and that `publications.yml` is not newer than `publications.xlsx` unless you intend to skip conversion; run once with `--force`, then `quarto render`.
 
-**YAML errors or empty listing**  
+**YAML errors or empty listing**\
 Verify headers match the table exactly. For tricky titles or authors, the script quotes YAML scalars; if it still fails, simplify the cell temporarily to isolate the issue.
 
-**Local test without editing `_quarto.yml`**  
+**Local test without editing `_quarto.yml`**\
 Run `python files/scripts/xlsx_to_yml.py`, then `quarto render publications.qmd` (or a full site render).
 
 ## Cheat sheet
